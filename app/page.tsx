@@ -86,7 +86,7 @@ export default function Home() {
         <div className="wrap hero-layout">
           <div className="hero-copy">
             <h1 id="hero-title">Independent <br />Google Ads <em>audits</em></h1>
-            <p className="hero-intro">We review Google Search campaigns for agencies and in-house teams. You get an interactive report showing where spend is wasted and what to fix first.</p>
+            <p className="hero-intro">We review Google Search campaigns for agencies and in-house teams. You get an interactive report with the evidence and a prioritised list of fixes for your paid media team to implement.</p>
             <div className="hero-actions">
               <a className="button button-lime" href={AUDIT_EXAMPLE_URL}>View a sample audit</a>
               <a className="button button-outline" href="#contact">Get a fixed quote</a>
