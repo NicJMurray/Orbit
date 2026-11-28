@@ -255,11 +255,6 @@ p{text-wrap:pretty}
 .audit-action strong{display:block;color:var(--ink)}
 .audit-details .section-heading{margin-bottom:0}
 .audit-details .section-heading p{color:var(--muted);max-width:36rem;margin-top:1.1rem}
-.audit-plan-list{list-style:none;max-width:36rem;padding:0;margin-top:1.45rem}
-.audit-plan-list li{display:grid;grid-template-columns:6.5rem minmax(0,1fr);align-items:baseline;gap:.9rem;border-top:1px solid #95b69250;padding-block:.9rem}
-.audit-plan-days{color:#c6dcb9;font-size:.875rem;font-weight:750}
-.audit-plan-list h3{font-size:clamp(1.15rem,2.2vw,1.55rem);line-height:1.18;letter-spacing:-.035em;font-weight:640}
-.audit-details .audit-plan-list p{margin-top:.32rem}
 .section-link{margin-top:1.2rem;font-weight:750}
 .audit-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.9rem,2vw,1.65rem)}
 .audit-card{padding:clamp(1.2rem,2.8vw,2.15rem);border:1px solid var(--paper-line);border-radius:var(--radius);background:var(--paper-bright);min-width:0}
@@ -352,7 +347,6 @@ p{text-wrap:pretty}
   .footer-grid{padding-top:1.65rem}
 }
 @media(max-width:495px){
-  .audit-plan-list li{grid-template-columns:1fr;gap:.25rem}
   .wrap{--pad:1.15rem}
   .header-layout .wordmark{font-size:1.27rem;gap:.43rem}
   .header-layout .wordmark svg{width:1.75rem;height:1.75rem}
