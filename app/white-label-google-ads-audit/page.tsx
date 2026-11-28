@@ -20,6 +20,21 @@ export const metadata: Metadata = {
   },
 };
 
+const useCases = [
+  {
+    title: "New business pitches",
+    description: "Use evidence from the account to show a prospect which fixes your team would prioritise and why.",
+  },
+  {
+    title: "Account handovers",
+    description: "Give the incoming team a baseline on tracking, budgets and campaign structure before it makes changes.",
+  },
+  {
+    title: "Client reviews",
+    description: "Use the findings to discuss what’s changed in the account and agree with your client where to focus next.",
+  },
+];
+
 export default function AgencyAuditPage() {
   return (
     <main id="main-content">
@@ -27,7 +42,7 @@ export default function AgencyAuditPage() {
         <div className="wrap audit-hero-layout">
           <div>
             <h1 id="agency-title">White-label Google Ads audits <em>for agencies</em></h1>
-            <p className="hero-intro">We review your client’s Google Search campaigns. You get an interactive report under your agency’s branding and stay the client’s point of contact.</p>
+            <p className="hero-intro">We review your client’s Google Search campaigns and deliver an interactive report under your agency’s branding. You stay the client’s point of contact and your paid media team handles any account changes.</p>
             <div className="hero-actions">
               <a className="button button-lime" href={AUDIT_QUOTE_URLS.agency}>Get a fixed quote</a>
               <a className="button button-outline" href={AUDIT_EXAMPLE_URL}>View a sample audit</a>
@@ -39,9 +54,25 @@ export default function AgencyAuditPage() {
             <dl>
               <div><dt>Executive summary</dt><dd>The findings that matter most.</dd></div>
               <div><dt>Interactive evidence</dt><dd>Explore results by campaign and market.</dd></div>
-              <div><dt>Action plan</dt><dd>See what to fix first and how to verify it.</dd></div>
+              <div><dt>Prioritised recommendations</dt><dd>See which fixes to tackle first and how to verify each change.</dd></div>
             </dl>
           </div>
+        </div>
+      </section>
+
+      <section className="light-section section-space" aria-labelledby="agency-use-cases-title">
+        <div className="wrap">
+          <div className="section-heading">
+            <h2 id="agency-use-cases-title">When to bring us in</h2>
+          </div>
+          <ul className="process-grid audit-cards" role="list">
+            {useCases.map(({ title, description }) => (
+              <li className="process-step" key={title}>
+                <h3>{title}</h3>
+                <p>{description}</p>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
@@ -49,7 +80,7 @@ export default function AgencyAuditPage() {
         <div className="wrap audit-details">
           <div className="section-heading">
             <h2 id="agency-scope-title">Scope and delivery</h2>
-            <p>Bring us in for a pitch, account handover or client review. We check campaign structure, bidding, search terms, ads, landing pages and conversion tracking.</p>
+            <p>We check campaign structure, bidding, search terms, ads, landing pages and conversion tracking.</p>
             <p className="section-link"><a href={AUDIT_CHECKLIST_URL}>See the audit checklist</a></p>
           </div>
           <div className="audit-brief">
