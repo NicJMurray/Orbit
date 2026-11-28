@@ -45,6 +45,29 @@ const findings = [
   },
 ];
 
+const plan = [
+  {
+    days: "Days 1–10",
+    title: "Fix tracking and blocked searches",
+    detail: "Verify that a test order counts once, then resolve the negative keyword blocking the UK product search.",
+  },
+  {
+    days: "Days 11–30",
+    title: "Separate brand and non-brand results",
+    detail: "Report them separately and record a baseline for non-brand performance before moving budgets.",
+  },
+  {
+    days: "Days 31–60",
+    title: "Test budget changes",
+    detail: "Run capped tests on the strongest product searches and in markets with reliable conversion tracking.",
+  },
+  {
+    days: "Days 61–90",
+    title: "Decide where to scale",
+    detail: "Look at the return on the extra spend before deciding which campaigns can support a higher budget.",
+  },
+];
+
 export default function AuditExamplePage() {
   return (
     <main id="main-content">
@@ -90,7 +113,18 @@ export default function AuditExamplePage() {
         <div className="wrap audit-details">
           <div className="section-heading">
             <h2 id="audit-plan-title">The 90-day plan</h2>
-            <p>The full report shows the evidence by market and the order we’d tackle each fix.</p>
+            <p>This is the order we’d tackle the findings for the fictional Alder &amp; Orbit account.</p>
+            <ol className="audit-plan-list" role="list">
+              {plan.map(step => (
+                <li key={step.days}>
+                  <span className="audit-plan-days">{step.days}</span>
+                  <div>
+                    <h3>{step.title}</h3>
+                    <p>{step.detail}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
             <p className="section-link"><a href={AUDIT_CHECKLIST_URL}>Use the audit checklist</a></p>
           </div>
           <div className="audit-brief">
