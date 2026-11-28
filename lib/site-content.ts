@@ -72,11 +72,31 @@ export const CASES = [
 
 export const FAQ = [
   {
+    question: "What’s included in a Google Ads audit?",
+    answer: "We review your Google Search campaigns, including campaign structure, budgets and bidding, search terms, ads, landing pages and conversion tracking.",
+  },
+  {
+    question: "What will I receive after the audit?",
+    answer: "You get one interactive HTML report with an executive summary, evidence by campaign and market, and prioritised recommendations. You can share the report with your team and open it offline.",
+  },
+  {
     question: "Will you make changes in our account?",
     answer: "The audit is a one-off review. Your team decides which recommendations to implement.",
   },
   {
+    question: "What account access do you need?",
+    answer: "We can use read-only access to your Google Ads account or work from exports we agree with you before starting.",
+  },
+  {
+    question: "How long does a Google Ads audit take?",
+    answer: "A standard audit takes about a week once we’ve agreed the scope and have read-only access or the agreed exports.",
+  },
+  {
     question: "What affects the price?",
     answer: "We quote based on the number of accounts and markets, and how much analysis the brief requires.",
+  },
+  {
+    question: "Do you offer white-label Google Ads audits?",
+    answer: "Yes. Your agency can share or present the report under its own branding and stay the client’s point of contact.",
   },
 ] as const;
