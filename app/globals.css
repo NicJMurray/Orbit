@@ -265,6 +265,8 @@ p{text-wrap:pretty}
 .audit-card dl{display:grid;gap:.85rem;margin:.95rem 0 0}
 .audit-card dt{font-weight:750}
 .audit-card dd{margin:.15rem 0 0}
+.report-summary{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(1.2rem,3.5vw,3.6rem);margin-top:clamp(2rem,4.5vw,4rem)}
+.report-summary dl{margin:0}
 .checklist-list{list-style:none;padding:0}
 .checklist-prep{display:grid;gap:.65rem;padding-left:1.15rem;margin-top:.85rem;color:#c8d8c8}
 .findings-table-wrap{overflow-x:auto;border:1px solid #8fb28c61;border-radius:var(--radius);background:#132119}
@@ -343,7 +345,7 @@ p{text-wrap:pretty}
   .contact-orbits{inset:-1rem -35% auto auto;width:82%;opacity:.34}
   .contact-standalone{min-height:0}
   .audit-hero-layout,.audit-details{grid-template-columns:minmax(0,1fr)}
-  .audit-card-grid{grid-template-columns:minmax(0,1fr)}
+  .audit-card-grid,.report-summary{grid-template-columns:minmax(0,1fr)}
   .footer-grid{padding-top:1.65rem}
 }
 @media(max-width:495px){
