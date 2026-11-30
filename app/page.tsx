@@ -15,7 +15,7 @@ export const metadata: Metadata = { alternates: { canonical: "/" } };
 const PROCESS = [
   { title: "Agree the scope", copy: "Tell us which accounts and markets to review. We’ll agree a fixed fee and delivery date." },
   { title: "Share access", copy: "Give us read-only access or send the agreed exports." },
-  { title: "Get your report", copy: "Standard audits take about a week once we have access or the exports. The HTML report is yours to keep and works offline." },
+  { title: "Get your report", copy: "Standard audits take about a week once we have access or the exports." },
 ] as const;
 
 function PillarArt({ type }: { type: (typeof AUDIT_PILLARS)[number]["id"] }) {
@@ -113,6 +113,26 @@ export default function Home() {
             ))}
           </div>
           <p className="section-link"><a href={AUDIT_CHECKLIST_URL}>See the Google Ads audit checklist</a></p>
+          <section className="audit-card report-summary" aria-labelledby="report-title">
+            <div>
+              <h3 id="report-title">What you get<span className="green-period">.</span></h3>
+              <p>One interactive report you can keep and share with your team. It opens in a browser, even offline.</p>
+            </div>
+            <dl>
+              <div>
+                <dt>Executive summary</dt>
+                <dd>See where spend is going and which findings need attention first.</dd>
+              </div>
+              <div>
+                <dt>Evidence by campaign and market</dt>
+                <dd>Explore the search terms, settings or conversion data behind each finding, with any gaps flagged.</dd>
+              </div>
+              <div>
+                <dt>Prioritised recommendations</dt>
+                <dd>See what to change and how your paid media team can check that each fix worked.</dd>
+              </div>
+            </dl>
+          </section>
         </div>
       </section>
 

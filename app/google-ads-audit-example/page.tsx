@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { AUDIT_QUOTE_URLS } from "../../lib/enquiry";
 import {
   AGENCY_AUDIT_URL,
   ALDER_ORBIT_CASE,
@@ -30,18 +29,21 @@ export const metadata: Metadata = {
 const findings = [
   {
     title: "US purchases could be counted twice",
-    evidence: "US campaigns could bid on two purchase actions. If both record the same order, Google Ads counts it twice.",
-    action: "Check both actions against orders. Use one verified purchase action for bidding.",
+    evidence: "The US Category campaign used purchases from the Google Ads tag and Google Analytics for bidding. One test order was recorded in both.",
+    action: "Check both actions against orders and choose one verified purchase action for bidding.",
+    verification: "Place a test order and confirm one primary purchase with the correct order ID, value and currency.",
   },
   {
     title: "A shared negative blocked a UK product term",
-    evidence: "A shared negative keyword blocked a product search that had a relevant campaign and landing page.",
-    action: "Fix the rule where it applies and check that the intended ad can show.",
+    evidence: "The UK product campaign targeted “portable table lamp”. A shared negative keyword list blocked that same search.",
+    action: "Resolve the conflict for the affected campaign after checking where else the shared list is used.",
+    verification: "Preview the search to confirm the intended ad can show and check that it opens the right product page.",
   },
   {
     title: "Brand searches hid weaker returns",
-    evidence: "Searches for the retailer’s name lifted overall returns and masked differences across non-brand campaigns.",
-    action: "Compare brand and non-brand returns by market before raising budgets.",
+    evidence: "Category campaigns in the US, France and Germany picked up searches for the retailer’s name. That lifted the overall return and obscured how non-brand searches performed.",
+    action: "Report brand and non-brand searches separately in each market before moving budget.",
+    verification: "Compare sales value per pound spent on non-brand searches and check total orders across both groups.",
   },
 ];
 
@@ -80,6 +82,7 @@ export default function AuditExamplePage() {
                 <h3>{finding.title}</h3>
                 <p>{finding.evidence}</p>
                 <p className="audit-action"><strong>Recommended fix</strong> {finding.action}</p>
+                <p className="audit-action"><strong>How to verify</strong> {finding.verification}</p>
               </li>
             ))}
           </ol>
@@ -95,7 +98,7 @@ export default function AuditExamplePage() {
           </div>
           <div className="audit-brief">
             <h3>Need an audit?</h3>
-            <a className="button button-lime" href={AUDIT_QUOTE_URLS.brand}>Get a fixed quote</a>
+            <a className="button button-lime" href="/contact">Get a fixed quote</a>
             <p className="section-link"><a href={AGENCY_AUDIT_URL}>See white-label audits for agencies</a></p>
           </div>
         </div>
