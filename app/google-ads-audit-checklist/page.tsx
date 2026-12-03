@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
-import { CopyFindingsTemplate } from "../../components/orbit/CopyFindingsTemplate";
 import { AUDIT_QUOTE_URLS } from "../../lib/enquiry";
-import { ALDER_ORBIT_CASE, AUDIT_CHECKLIST_URL, AUDIT_EXAMPLE_URL, AUDIT_URL } from "../../lib/site-content";
+import { ALDER_ORBIT_CASE, AUDIT_CHECKLIST_URL, AUDIT_URL } from "../../lib/site-content";
 
 const title = "Google Ads audit checklist";
-const description = "Run eight practical checks on your Google Search campaigns, from tracking and search terms to budgets and conversion value. Copy the findings template into a spreadsheet.";
+const description = "See what Orbit Audits checks in a Google Search audit, from conversion tracking and wasted spend to where there’s room to grow. See a sample finding.";
 
 export const metadata: Metadata = {
   title,
@@ -24,56 +23,43 @@ export const metadata: Metadata = {
 const checks = [
   {
     title: "Conversion tracking",
-    location: "Open the Conversions summary under Goals. Check which conversion goals each Search campaign uses and which actions are included.",
-    flag: "A sale recorded by both the Google Ads tag and a GA4 import, or a campaign bidding towards an action that rarely becomes a customer.",
-    action: "Trace a test order or enquiry through to the systems that receive it. Verify the recorded action, ID and value where available, then confirm which action the campaign should use for bidding.",
-    reference: { href: "https://support.google.com/google-ads/answer/10995103?hl=en-GB", label: "Google Ads conversion goals" },
+    review: "We check which actions your Search campaigns count and optimise towards, and whether the available evidence backs them up.",
+    flag: "The same sale counted twice, or campaigns bidding towards actions that don’t reflect a sale or a useful enquiry.",
   },
   {
     title: "Account structure",
-    location: "Review campaigns and ad groups by brand, market, product or service, and the intent of the searches they cover.",
-    flag: "Branded searches dominate the combined return, or different markets and search intents share a budget despite having different goals.",
-    action: "Report brand and non-brand performance separately. Compare each against its objective, then decide whether a change to budgets or structure would help.",
+    review: "We review how campaigns and ad groups are split by brand, market, product or service. We compare brand and non-brand performance separately.",
+    flag: "Brand searches making overall returns look stronger, or different markets sharing a budget despite having different goals.",
   },
   {
     title: "Search terms and negative keywords",
-    location: "Open Search terms under Insights and reports. Add keyword, cost, conversions and, if you track it, conversion value. Sort by cost and check any attached negative keyword lists.",
-    flag: "Repeated spend on searches outside the offer, or an active keyword blocked by a negative.",
-    action: "Exclude clearly irrelevant searches at the narrowest level that solves the problem. Give relevant searches time to convert. Check shared lists before editing them and verify the intended ad is eligible afterwards.",
-    reference: { href: "https://support.google.com/google-ads/answer/2472708?hl=en-GB", label: "Google Ads search terms report" },
+    review: "We look at the searches your ads actually appeared for, where spend went and whether exclusions are working as intended.",
+    flag: "Spend on searches unrelated to what you sell, or a shared negative keyword blocking a search you want to show up for.",
   },
   {
     title: "Bidding and budgets",
-    location: "In the campaign table, compare cost and results against targets. Add Search lost IS (budget) and Search lost IS (rank), and check recent changes before drawing conclusions.",
-    flag: "A campaign meeting its target but missing eligible impressions because of budget, or a campaign losing impressions to Ad Rank rather than budget.",
-    action: "Validate tracking and separate brand from non-brand before moving spend. If budget is the constraint, test a measured increase. If rank is the constraint, review bids and relevance first.",
-    reference: { href: "https://support.google.com/google-ads/answer/7103314?hl=en-GB", label: "Google Ads impression share columns" },
+    review: "We review bid strategies, performance targets and budget allocation. We look at whether budget or Ad Rank is limiting visibility.",
+    flag: "Where there may be room to spend more, where to hold back and where a bigger budget may not solve the problem.",
   },
   {
     title: "Locations and networks",
-    location: "Review location targets and exclusions in campaign settings. Check the matched locations report, then segment campaign results by network.",
-    flag: "Spend in areas you cannot serve, or a network that looks efficient on reported conversions but delivers few qualified outcomes.",
-    action: "Check whether the campaign targets people in your areas or also people interested in them. Compare Google Search and Search Partners using quality as well as cost before changing settings.",
-    reference: { href: "https://support.google.com/google-ads/answer/1722038?hl=en-GB", label: "Google Ads location options" },
+    review: "We review which locations and networks your campaigns can reach. Where reporting allows, we compare performance across them.",
+    flag: "Ads reaching beyond the areas you serve, or Search Partners performance that needs a separate look before you make a decision.",
   },
   {
     title: "Ads and assets",
-    location: "Review active Search ads and their assets alongside the highest-spend queries in each ad group.",
-    flag: "An expired offer, a sitelink to a retired page, or headlines that promise something the landing page doesn’t deliver.",
-    action: "Update the parts that create the mismatch. Check the ad copy and destination together before reviewing the new performance.",
+    review: "We review how well Search ads, offers and sitelinks match the searches they show for and the pages they send people to.",
+    flag: "An expired offer, a sitelink to a retired page or an ad that promises something the landing page doesn’t deliver.",
   },
   {
     title: "Landing pages",
-    location: "Review final URLs by campaign or ad group. Open the destinations on mobile and follow the path to purchase or enquiry.",
-    flag: "A redirect to the wrong product, language or market, or a form that’s difficult to complete on mobile.",
-    action: "Send the ad to the closest relevant page. Verify the destination and the conversion event after the change.",
+    review: "We review the pages your Search ads send people to and look for obvious friction on the path to purchase or enquiry.",
+    flag: "Traffic sent to the wrong product or market, or a broken link or form getting in the way.",
   },
   {
-    title: "Check what conversions are worth",
-    location: "If you have CRM or order data, compare it with Google Ads over the same period. Only break results down by campaign if you can reliably match the records.",
-    flag: "A low cost per lead hiding poor qualification, or strong reported revenue that includes orders later cancelled or refunded.",
-    action: "Where the data supports it, compare cost per qualified lead or check net sales after refunds and cancellations. If you cannot verify the outcome, note that before using it to move budget.",
-    reference: { href: "https://support.google.com/google-ads/answer/2998031?hl=en-GB", label: "Google Ads offline conversion imports" },
+    title: "Lead quality and sales value",
+    review: "Where CRM or order data is available and in scope, we check whether reported conversions turn into qualified leads or net sales.",
+    flag: "Cheap leads that don’t qualify or revenue that still includes refunds. If we can’t verify the outcome, we say so.",
   },
 ];
 
@@ -85,12 +71,6 @@ const workedFinding = [
   "Resolve the conflict for the affected campaign.",
   "Confirm eligibility and check the intended ad and final URL.",
 ];
-const findingsTemplate = [
-  columns,
-  workedFinding,
-  ...checks.map(check => [check.title, "", "", "", ""]),
-].map(row => row.join("\t")).join("\n");
-
 export default function AuditChecklistPage() {
   return (
     <main id="main-content">
@@ -98,19 +78,18 @@ export default function AuditChecklistPage() {
         <div className="wrap audit-hero-layout">
           <div>
             <h1 id="checklist-title">Google Ads <em>audit checklist</em></h1>
-            <p className="hero-intro">Use these eight checks to review your own Google Search campaigns. See where to look, what to flag and what to fix first.</p>
+            <p className="hero-intro">Here’s what we look at when we audit your Google Search campaigns, what we flag and how we decide what’s worth fixing first.</p>
             <div className="hero-actions">
-              <a className="button button-lime" href="#audit-checks">Jump to the checks</a>
-              <a className="button button-outline" href="#findings-template">Findings template</a>
+              <a className="button button-lime" href="#audit-checks">See what we check</a>
+              <a className="button button-outline" href="#findings-template">See a sample finding</a>
             </div>
           </div>
           <aside className="audit-brief" aria-labelledby="checklist-prep-title">
-            <h2 id="checklist-prep-title">Before you start</h2>
+            <h2 id="checklist-prep-title">What you get back</h2>
             <ul className="checklist-prep">
-              <li>Write down the decision the audit needs to inform, such as where to put more budget.</li>
-              <li>Export campaign performance, search terms and conversion actions for the same dates.</li>
-              <li>Pick comparable periods and allow time for recent clicks to turn into conversions.</li>
-              <li>Agree what counts as success: qualified leads, sales or revenue.</li>
+              <li>An interactive report with the evidence behind each finding.</li>
+              <li>Clear priorities, recommended fixes and how to verify them.</li>
+              <li>We recommend the changes. Your team decides what to implement.</li>
             </ul>
           </aside>
         </div>
@@ -119,7 +98,7 @@ export default function AuditChecklistPage() {
       <section className="light-section section-space" id="audit-checks" aria-labelledby="checks-title">
         <div className="wrap">
           <div className="section-heading">
-            <h2 id="checks-title">Eight checks for a Search account</h2>
+            <h2 id="checks-title">Eight things we check in a Google Search audit</h2>
           </div>
           <ol className="audit-card-grid checklist-list">
             {checks.map(check => (
@@ -127,19 +106,14 @@ export default function AuditChecklistPage() {
                 <h3>{check.title}</h3>
                 <dl>
                   <div>
-                    <dt>Where to look</dt>
-                    <dd>{check.location}</dd>
+                    <dt>What we review</dt>
+                    <dd>{check.review}</dd>
                   </div>
                   <div>
-                    <dt>What to flag</dt>
+                    <dt>What we flag</dt>
                     <dd>{check.flag}</dd>
                   </div>
-                  <div>
-                    <dt>What to do next</dt>
-                    <dd>{check.action}</dd>
-                  </div>
                 </dl>
-                {check.reference && <p className="section-link"><a href={check.reference.href}>{check.reference.label}</a></p>}
               </li>
             ))}
           </ol>
@@ -149,20 +123,20 @@ export default function AuditChecklistPage() {
       <section className="light-section section-space" aria-labelledby="checklist-priority-title">
         <div className="wrap">
           <div className="section-heading">
-            <h2 id="checklist-priority-title">What to fix first</h2>
+            <h2 id="checklist-priority-title">How we prioritise the findings</h2>
           </div>
           <ol className="process-grid checklist-list">
             <li className="process-step">
-              <h3>Fix what breaks measurement or sales</h3>
-              <p>Start with duplicate conversion actions, broken forms or ads sending people to the wrong page.</p>
+              <h3>Measurement and broken journeys</h3>
+              <p>We put issues that distort results or block sales and enquiries first.</p>
             </li>
             <li className="process-step">
-              <h3>Stop confirmed wasted spend</h3>
-              <p>Act on irrelevant searches or areas you cannot serve. Record the evidence and check what the change affected.</p>
+              <h3>Confirmed wasted spend</h3>
+              <p>We show where spend is going to irrelevant searches or areas you can’t serve, and what we’d change.</p>
             </li>
             <li className="process-step">
-              <h3>Test before scaling</h3>
-              <p>Once you trust the data, make one material change at a time. Record the metric, change date and when you’ll review it.</p>
+              <h3>Opportunities to test</h3>
+              <p>If there’s a case for moving budget, we explain what we’d test and what would tell us it worked.</p>
             </li>
           </ol>
         </div>
@@ -171,8 +145,8 @@ export default function AuditChecklistPage() {
       <section className="work section-space" id="findings-template" aria-labelledby="template-title">
         <div className="wrap">
           <div className="section-heading split-heading">
-            <h2 id="template-title">Record your findings</h2>
-            <p>Use one row per finding. Record the evidence, fix and how to verify it.</p>
+            <h2 id="template-title">What a finding looks like</h2>
+            <p>The report shows what we found, why it matters and what we recommend your team does next.</p>
           </div>
           <div className="findings-table-wrap" role="region" aria-label="Worked finding from the fictional audit" tabIndex={0}>
             <table className="findings-table">
@@ -188,7 +162,6 @@ export default function AuditChecklistPage() {
               </tbody>
             </table>
           </div>
-          <CopyFindingsTemplate template={findingsTemplate} />
           <p className="section-link"><a href={AUDIT_URL}>Open the full interactive audit</a></p>
         </div>
       </section>
@@ -196,10 +169,9 @@ export default function AuditChecklistPage() {
       <section className="light-section section-space" aria-labelledby="checklist-next-title">
         <div className="wrap">
           <div className="section-heading">
-            <h2 id="checklist-next-title">Get a second opinion</h2>
+            <h2 id="checklist-next-title">Get a Google Ads audit</h2>
           </div>
-          <p className="section-link"><a href={AUDIT_EXAMPLE_URL}>View a sample audit</a></p>
-          <p>For a paid audit, we agree what to review based on your goals and the data you can share. We recommend what to fix first; your team makes the changes.</p>
+          <p>We agree the scope up front based on your goals and the data you can share.</p>
           <p className="section-link"><a className="button button-ink" href={AUDIT_QUOTE_URLS.brand}>Get a fixed quote</a></p>
         </div>
       </section>
