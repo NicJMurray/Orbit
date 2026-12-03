@@ -125,7 +125,7 @@ export default function AuditChecklistPage() {
           <div className="section-heading">
             <h2 id="checklist-priority-title">How we prioritise the findings</h2>
           </div>
-          <ol className="process-grid checklist-list">
+          <ol className="process-grid audit-cards checklist-list">
             <li className="process-step">
               <h3>Measurement and broken journeys</h3>
               <p>We put issues that distort results or block sales and enquiries first.</p>
