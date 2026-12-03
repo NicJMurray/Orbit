@@ -1,3 +1,4 @@
+import { newsPath } from "../../lib/paid-search-news";
 import { ABOUT_URL, AGENCY_AUDIT_URL, AUDIT_CHECKLIST_URL } from "../../lib/site-content";
 import { MobileMenu } from "./MobileMenu";
 
@@ -6,6 +7,7 @@ export const navLinks = [
   { href: "/#work", label: "Examples" },
   { href: AGENCY_AUDIT_URL, label: "For agencies" },
   { href: ABOUT_URL, label: "About" },
+  { href: newsPath, label: "News" },
 ] as const;
 
 export function Mark({ size = 33 }: { size?: number }) {
