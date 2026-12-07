@@ -4,8 +4,8 @@
 .orbit-news-story h1{font-size:clamp(2.4rem,5.4vw,5rem)}
 .orbit-news-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
 .orbit-news-list li,.orbit-news-body section{min-width:0}
-.orbit-news-list h3{margin:.35rem 0 .7rem}
-.orbit-news-list h3 a,.orbit-news-body section a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}
+.orbit-news-list h4{margin:.35rem 0 .7rem}
+.orbit-news-list h4 a,.orbit-news-body section a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}
 .orbit-news-meta{font-size:.86rem;line-height:1.45}
 .orbit-news-hero .orbit-news-meta{margin:.9rem 0;color:#c8d8c8}
 .orbit-news-body{display:grid;gap:clamp(1.45rem,4vw,2.4rem)}
@@ -14,3 +14,6 @@
 .orbit-news-body p+p{margin-top:.8rem}
 .orbit-news-body ul{padding-left:1.25rem}
 @media(max-width:680px){.orbit-news-list{grid-template-columns:minmax(0,1fr)}}
+.orbit-news-months{display:grid;gap:clamp(1.5rem,4vw,2.5rem)}
+.orbit-news-months section>h3{margin:0 0 .85rem}
+.orbit-news-list h4{font-size:clamp(1.15rem,2.5vw,1.45rem);overflow-wrap:anywhere}

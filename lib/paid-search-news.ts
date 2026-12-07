@@ -1,10 +1,10 @@
 export const newsPath = "/news";
-export const octoberArchivePublished = "2026-12-03";
 export const newsAuthors = ["Sam", "Nic"] as const;
 
 type Story = {
   slug: string;
   date: string;
+  publishedDate: string;
   category: string;
   title: string;
   summary: string;
@@ -17,8 +17,67 @@ type Story = {
 
 export const paidSearchNews: Story[] = [
   {
+    "slug": "google-ads-ai-max-dsa-click-accreditation",
+    "date": "2026-11-22",
+    "publishedDate": "2026-12-07",
+    "category": "Google Search measurement",
+    "title": "Google Ads click accreditation: where AI Max and Dynamic Search Ads sit",
+    "summary": "Google’s methodology puts AI Max and Dynamic Search Ads outside the MRC process for Search campaign clicks. Here’s what that means for reporting and how to judge the traffic separately.",
+    "change": [
+      "A Search campaign can report one total for clicks even when the traffic came through different types of matching. Google’s methodology says that clicks from AI Max and Dynamic Search Ads (DSA) fall outside the Media Rating Council’s accreditation process for Search campaign clicks. PPC News Feed reported the clarification on 22 November. Google’s methodology doesn’t give an effective date for the clarification.",
+      "That is a distinction about what was independently assessed. It doesn’t mean Google stopped counting those clicks, that the clicks are invalid or that accreditation was withdrawn."
+    ],
+    "sections": [
+      {
+        "heading": "What to say in a client report",
+        "paragraphs": [
+          "In March, the MRC confirmed continuing accreditation for specified Google Ads click and invalid-click measurements. Google’s methodology spells out the exclusions for AI Max and DSA. If you mention accreditation in a client report, name the measurement and its scope in the same sentence. Avoid calling the whole campaign MRC-accredited when its click total may include activity outside that scope.",
+          "Accreditation and lead quality are different questions. For the latter, compare what the account reports with which enquiries the client’s sales team actually qualifies, where that data is available."
+        ]
+      },
+      {
+        "heading": "How to spot AI Max expansion in your data",
+        "paragraphs": [
+          "Google’s ValueTrack documentation shows why keyword match type alone can miss expansion traffic. For example, matchtype=b can appear alongside search_term_matchtype=a. The first value identifies the broad-match keyword credited with the click; the second identifies a search term matched through AI Max expansion. If you already collect those parameters, you can break out that traffic instead of treating it as ordinary broad match. Keep unclassified traffic separate rather than assuming it came from standard keyword matches."
+        ]
+      },
+      {
+        "heading": "When cheaper enquiries cost more",
+        "paragraphs": [
+          "In a fictional account, AI Max expansion spends £600 for 30 enquiries, while standard keyword matches spend £600 for 20. Expansion looks cheaper at £20 per enquiry versus £30. But if the sales team qualifies six of the expansion enquiries and ten of the others, the figures flip to £100 versus £60 per qualified lead.",
+          "Before changing bids or budgets, check that both groups had the same time to qualify and that missing tracking didn’t skew either group. Even then, the comparison doesn’t tell you how many of those leads would have arrived without expansion. That’s a question for a controlled test."
+        ]
+      }
+    ],
+    "auditNote": "Relevant when an account uses AI Max or DSA and its reporting makes a campaign-wide accreditation claim or blends traffic from different matching routes.",
+    "takeaway": "Be precise about what accreditation covers. Decide what to do with expansion traffic based on qualified outcomes, not the campaign’s blended cost per enquiry.",
+    "sources": [
+      {
+        "name": "Google Ads Help: click measurement and accreditation methodology",
+        "href": "https://support.google.com/google-ads/answer/2616016?hl=en-GB"
+      },
+      {
+        "name": "PPC News Feed: 22 November coverage",
+        "href": "https://ppcnewsfeed.com/ppc-news/2026-11/ai-max-and-dsa-fall-outside-googles-mrc-click-accreditation/"
+      },
+      {
+        "name": "Media Rating Council: March 2026 accreditation letter",
+        "href": "https://www.mediaratingcouncil.org/sites/default/files/Accreditation%20Letters/Google/GI033126_Google_Ads_Accreditation_Letter.pdf"
+      },
+      {
+        "name": "Google Ads Help: ValueTrack parameter reference",
+        "href": "https://support.google.com/google-ads/answer/2375447/about-valuetrack-parameters?hl=en"
+      },
+      {
+        "name": "Search Engine Land: AI Max ValueTrack coverage",
+        "href": "https://searchengineland.com/google-ads-introduces-new-valuetrack-parameter-to-identify-ai-max-traffic-501420"
+      }
+    ]
+  },
+  {
     slug: "google-ai-mode-ads-uk-rollout",
     date: "2026-10-28",
+    publishedDate: "2026-12-03",
     category: "Google Search",
     title: "Google AI Mode ads: what the October rollout meant for UK advertisers",
     summary: "Google expanded AI Mode ads to ten markets and named the UK as a planned next market. Here’s what the announcement did and didn’t establish.",
@@ -52,6 +111,7 @@ export const paidSearchNews: Story[] = [
   {
     slug: "google-ads-new-customer-value-multipliers",
     date: "2026-10-22",
+    publishedDate: "2026-12-03",
     category: "Bidding & measurement",
     title: "Google Ads new customer value multipliers: bidding value isn’t revenue",
     summary: "Google added an alternative to flat customer-value uplifts. The decision is how much more a first order is worth, not how much you want reported value to rise.",
@@ -86,6 +146,7 @@ export const paidSearchNews: Story[] = [
   {
     slug: "google-ads-search-partners-budget-controls",
     date: "2026-10-14",
+    publishedDate: "2026-12-03",
     category: "Budget & targeting",
     title: "Google Ads Search Partners budget controls: when is a cap useful?",
     summary: "Google added a way to prioritise some networks and cap the intended budget share of lower-priority ones. That gives Search advertisers a middle option.",
@@ -120,6 +181,7 @@ export const paidSearchNews: Story[] = [
   {
     slug: "google-ads-conversion-lift-search",
     date: "2026-10-07",
+    publishedDate: "2026-12-03",
     category: "Measurement",
     title: "Google Ads Conversion Lift for Search: when does a test make sense?",
     summary: "Google opened up self-serve Conversion Lift for eligible Search and Performance Max advertisers. It answers a different question from attributed CPA.",
@@ -153,6 +215,7 @@ export const paidSearchNews: Story[] = [
   {
     slug: "google-ads-business-name-domain-policy",
     date: "2026-10-01",
+    publishedDate: "2026-12-03",
     category: "Ads policy",
     title: "Google Ads business name policy: when your brand and domain differ",
     summary: "Google clarified when a business name asset can differ from the destination domain. The exception is for qualifying direct sellers, not intermediaries.",
@@ -188,4 +251,19 @@ export const paidSearchNews: Story[] = [
 
 export function newsDate(date: string) {
   return new Intl.DateTimeFormat("en-GB", { dateStyle: "long", timeZone: "UTC" }).format(new Date(date));
+}
+
+export function newsByMonth() {
+  const months = new Map<string, Story[]>();
+  for (const story of [...paidSearchNews].sort((a, b) => b.date.localeCompare(a.date))) {
+    const month = story.date.slice(0, 7);
+    const stories = months.get(month) ?? [];
+    stories.push(story);
+    months.set(month, stories);
+  }
+  return Array.from(months, ([key, stories]) => ({
+    key,
+    label: new Intl.DateTimeFormat("en-GB", { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${key}-01`)),
+    stories,
+  }));
 }
