@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { newsDate, newsPath, paidSearchNews } from "../../lib/paid-search-news";
+import { newsByMonth, newsDate, newsPath } from "../../lib/paid-search-news";
 import "./news.css";
 
 const title = "Paid search news";
@@ -23,18 +23,25 @@ export default function NewsIndex() {
       <section className="light-section section-space" aria-labelledby="archive-title">
         <div className="wrap">
           <div className="section-heading">
-            <h2 id="archive-title">October 2026</h2>
-            <p>Five updates from October, one per week. Dates refer to the news, not when Orbit published the analysis.</p>
+            <h2 id="archive-title">News archive</h2>
+            <p>Grouped by when the news happened. Each article shows when Orbit published its analysis.</p>
           </div>
-          <ul className="orbit-news-list">
-            {paidSearchNews.map(story => (
-              <li key={story.slug} className="audit-card">
-                <p className="orbit-news-meta"><time dateTime={story.date}>{newsDate(story.date)}</time> · {story.category}</p>
-                <h3><a href={`${newsPath}/${story.slug}`}>{story.title}</a></h3>
-                <p>{story.summary}</p>
-              </li>
+          <div className="orbit-news-months">
+            {newsByMonth().map(({ key, label, stories }) => (
+              <section key={key} aria-labelledby={`news-month-${key}`}>
+                <h3 id={`news-month-${key}`}>{label}</h3>
+                <ul className="orbit-news-list">
+                  {stories.map(story => (
+                    <li key={story.slug} className="audit-card">
+                      <p className="orbit-news-meta"><time dateTime={story.date}>{newsDate(story.date)}</time> · {story.category}</p>
+                      <h4><a href={`${newsPath}/${story.slug}`}>{story.title}</a></h4>
+                      <p>{story.summary}</p>
+                    </li>
+                  ))}
+                </ul>
+              </section>
             ))}
-          </ul>
+          </div>
         </div>
       </section>
     </main>
