@@ -1,9 +1,10 @@
 import { newsPath } from "../../lib/paid-search-news";
-import { ABOUT_URL, AGENCY_AUDIT_URL, AUDIT_CHECKLIST_URL } from "../../lib/site-content";
+import { ABOUT_URL, AGENCY_AUDIT_URL, AUDIT_CHECKLIST_URL, AUDIT_REPORT_URL } from "../../lib/site-content";
 import { MobileMenu } from "./MobileMenu";
 
 export const navLinks = [
   { href: "/#services", label: "Audit scope" },
+  { href: AUDIT_REPORT_URL, label: "The report" },
   { href: "/#work", label: "Examples" },
   { href: AGENCY_AUDIT_URL, label: "For agencies" },
   { href: ABOUT_URL, label: "About" },

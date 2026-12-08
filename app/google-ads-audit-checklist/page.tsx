@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { AUDIT_QUOTE_URLS } from "../../lib/enquiry";
-import { ALDER_CASE, AUDIT_CHECKLIST_URL, AUDIT_EXAMPLE_URL } from "../../lib/site-content";
+import { ALDER_CASE, AUDIT_CHECKLIST_URL, AUDIT_EXAMPLE_URL, AUDIT_REPORT_URL } from "../../lib/site-content";
 
 const title = "Google Ads audit checklist";
 const description = "See what Aubit checks in a Google Search audit, from conversion tracking and wasted spend to where there’s room to grow. See a sample finding.";
@@ -87,10 +87,11 @@ export default function AuditChecklistPage() {
           <aside className="audit-brief" aria-labelledby="checklist-prep-title">
             <h2 id="checklist-prep-title">What you get back</h2>
             <ul className="checklist-prep">
-              <li>An interactive report with the evidence behind each finding.</li>
+              <li>An interactive report with visual charts and the evidence behind each finding.</li>
               <li>Clear priorities, recommended fixes and how to verify them.</li>
               <li>We recommend the changes. Your team decides what to implement.</li>
             </ul>
+            <p className="section-link"><a href={AUDIT_REPORT_URL}>See the interactive report format</a></p>
           </aside>
         </div>
       </section>

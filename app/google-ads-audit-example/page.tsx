@@ -6,11 +6,13 @@ import {
   AUDIT_CHECKLIST_URL,
   AUDIT_DOWNLOAD_URL,
   AUDIT_EXAMPLE_URL,
+  AUDIT_PRESENT_URL,
+  AUDIT_REPORT_URL,
   AUDIT_URL,
 } from "../../lib/site-content";
 
 const title = "Google Ads audit example";
-const description = "See a sample Google Ads Search audit for a fictional retailer. Explore findings on purchase tracking, negative keywords and where to move budget.";
+const description = "Explore an interactive Google Ads audit example with performance charts, prioritised fixes and a 90-day plan. Try Present mode or download the sample HTML.";
 
 export const metadata: Metadata = {
   title,
@@ -56,11 +58,12 @@ export default function AuditExamplePage() {
           <div>
             <p className="eyebrow"><span className="eyebrow-mark" aria-hidden="true" /> Alder &amp; Vale · Fictional example</p>
             <h1 id="audit-example-title">Google Ads <em>audit example</em></h1>
-            <p className="hero-intro">Get your bearings in the market atlas. A fictional lighting retailer runs Google Search campaigns in 12 markets. Which have room for more spend?</p>
+            <p className="hero-intro">Get your bearings in the market atlas for a fictional lighting retailer. Compare 12 markets, explore the evidence behind the top fixes and see which campaigns have room for more spend.</p>
             <div className="hero-actions">
               <a className="button button-gold" href={AUDIT_URL}>Open the interactive report</a>
               <a className="button button-outline" href={AUDIT_DOWNLOAD_URL} download="Aubit-Sample-Audit.html">Download HTML</a>
             </div>
+            <p className="section-link"><a href={AUDIT_PRESENT_URL}>Open the sample in Present mode</a></p>
           </div>
           <img
             className="audit-example-image"
@@ -95,6 +98,7 @@ export default function AuditExamplePage() {
           <div className="section-heading">
             <h2 id="audit-next-title">For your paid media team</h2>
             <p>Aubit reviews the account and recommends which fixes to prioritise. Your paid media team decides which changes to make and handles implementation.</p>
+            <p className="section-link"><a href={AUDIT_REPORT_URL}>See how the interactive audit report works</a></p>
             <p className="section-link"><a href={AUDIT_CHECKLIST_URL}>Use the audit checklist</a></p>
           </div>
           <div className="audit-brief">

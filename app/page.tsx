@@ -7,6 +7,7 @@ import {
   AUDIT_CHECKLIST_URL,
   AUDIT_EXAMPLE_URL,
   AUDIT_PILLARS,
+  AUDIT_REPORT_URL,
   FAQ,
   SITE_ORIGIN,
 } from "../lib/site-content";
@@ -88,7 +89,7 @@ export default function Home() {
         <div className="wrap hero-layout">
           <div className="hero-copy">
             <h1 id="hero-title">Independent <br />Google Ads <em>audits</em></h1>
-            <p className="hero-intro">See where your Google Search budget goes, what’s worth fixing first and where there’s room to grow. We give agencies and in-house teams an interactive report with the evidence behind each recommendation.</p>
+            <p className="hero-intro">See what to fix first in your Google Search account. Aubit gives you a clear action plan, interactive charts and the evidence behind each recommendation.</p>
             <div className="hero-actions">
               <a className="button button-gold" href={AUDIT_EXAMPLE_URL}>View a sample audit</a>
               <a className="button button-outline" href="#contact">Get a fixed quote</a>
@@ -118,7 +119,8 @@ export default function Home() {
           <section className="audit-card report-summary" aria-labelledby="report-title">
             <div>
               <h3 id="report-title">What you get<span className="gold-period">.</span></h3>
-              <p>One interactive report you can keep and share with your team. It opens in a browser, even offline.</p>
+              <p>An interactive PPC audit in a single HTML file. Start with the priorities and open the supporting detail as you need it. You can share it and use it offline.</p>
+              <p className="section-link"><a className="button button-outline" href={AUDIT_REPORT_URL}>Explore the report format</a></p>
             </div>
             <dl>
               <div>
@@ -126,12 +128,16 @@ export default function Home() {
                 <dd>See where spend is going and which findings need attention first.</dd>
               </div>
               <div>
-                <dt>Evidence by campaign and market</dt>
-                <dd>Explore the search terms, settings or conversion data behind each finding, with any gaps flagged.</dd>
+                <dt>Prioritised action plan</dt>
+                <dd>See what to change, why it matters and how to check that the fix worked.</dd>
               </div>
               <div>
-                <dt>Prioritised recommendations</dt>
-                <dd>See what to change and how your paid media team can check that each fix worked.</dd>
+                <dt>Interactive charts and evidence</dt>
+                <dd>Compare markets, filter search terms and open the settings or conversion data behind the findings.</dd>
+              </div>
+              <div>
+                <dt>Present mode</dt>
+                <dd>Walk through the key results and decisions on your own or in a client meeting.</dd>
               </div>
             </dl>
           </section>

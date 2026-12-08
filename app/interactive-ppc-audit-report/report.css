@@ -1,0 +1,51 @@
+.report-chart {
+  border-color: var(--gold-line);
+}
+
+.report-chart figcaption h2 {
+  margin-top: .65rem;
+}
+
+.report-chart dd {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 3.75rem;
+  gap: .65rem;
+  align-items: center;
+}
+
+.report-chart dd strong {
+  color: var(--gold-bright);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.report-chart-track {
+  display: block;
+  height: .5rem;
+  overflow: hidden;
+  border-radius: .25rem;
+  background: #e8bd7429;
+}
+
+.report-chart-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--gold);
+}
+
+.report-chart > p:first-of-type {
+  margin-top: 1.15rem;
+}
+
+.report-chart .section-link a {
+  color: var(--gold-bright);
+}
+
+.report-walkthrough {
+  list-style: none;
+}
+
+.report-walkthrough .section-link {
+  margin-top: .8rem;
+}
