@@ -1,10 +1,10 @@
-# Orbit Audits
+# Aubit
 
-The marketing site for Orbit Audits, served at https://orbit.njmurray.com/. The repository is the source of truth; make site changes in GitHub and review them in a pull request before merging to `main`.
+The marketing site for Aubit, served at https://aubit.njmurray.com/. The repository is the source of truth; make site changes in GitHub and review them in a pull request before merging to `main`.
 
 - Homepage: `app/page.tsx`; shared copy: `lib/site-content.ts`.
 - Interactive globe: `components/orbit/Globe.tsx`.
-- Downloadable fictional audit: `public/alder-orbit-audit.html`.
+- Downloadable fictional audit: `public/aubit-sample-audit.html`.
 - Contact UI: `components/orbit/ContactForm.tsx`; enquiry processing: `app/api/enquiries/route.ts`.
 - Search metadata: `app/layout.tsx`; crawler files: `public/robots.txt` and `public/sitemap.xml`.
 

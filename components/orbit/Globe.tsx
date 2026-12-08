@@ -99,7 +99,7 @@ export function Globe() {
     }
     const grids = gridLines();
     const traces = [
-      { angle: -0.43, width: 1.43, height: 0.37, color: "rgba(176,229,170," },
+      { angle: -0.43, width: 1.43, height: 0.37, color: "rgba(233,199,126," },
       { angle: 0.23, width: 1.34, height: 0.45, color: "rgba(174,226,199," },
     ];
     const stars = Array.from({ length: 97 }, (_, i) => {
@@ -241,7 +241,7 @@ export function Globe() {
         const tx = cx + dx * Math.cos(orbit.angle) - dy * Math.sin(orbit.angle);
         const ty = cy + dx * Math.sin(orbit.angle) + dy * Math.cos(orbit.angle);
         ctx.beginPath();
-        ctx.fillStyle = i ? "#b8e5ce" : "#dbfb9a";
+        ctx.fillStyle = i ? "#b8e5ce" : "#e9c77e";
         ctx.shadowColor = ctx.fillStyle;
         ctx.shadowBlur = 13;
         ctx.arc(tx, ty, i ? 1.9 : 2.65, 0, TAU);

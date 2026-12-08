@@ -1,6 +1,6 @@
 import { deliverEnquiry, retryPendingEnquiries } from "../lib/enquiry-notification";
 
-// This Worker has no public route. The Orbit Pages project calls it through
+// This Worker has no public route. The Aubit website calls it through
 // the ENQUIRY_MAILER service binding; it never accepts an address from a client.
 export default {
   async fetch(request: Request, env: Cloudflare.Env) {

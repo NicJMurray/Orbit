@@ -2,7 +2,7 @@
 
 ## Production website
 
-Cloudflare Pages builds the `main` branch of `NicJMurray/Orbit`. Use `npm run build:pages` and publish `dist/client`; the production host is `orbit.njmurray.com`. Pull requests are the easiest way for two collaborators to review changes together. Do not change the ChatGPT Site copy as part of the publishing workflow.
+Cloudflare Pages builds the `main` branch of `NicJMurray/Orbit`. Use `npm run build:pages` and publish `dist/client` to serve Aubit at `aubit.njmurray.com`. Page requests to `orbit.njmurray.com` redirect to the new hostname. Pull requests are the easiest way for two collaborators to review changes together. Do not change the ChatGPT Site copy as part of the publishing workflow.
 
 Run `npm ci && npm run build:pages` locally. The homepage, contact page and sample report are served by the existing Vinext app; the sample report is intentionally excluded from search.
 

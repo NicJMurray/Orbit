@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { AUDIT_QUOTE_URLS } from "../../lib/enquiry";
-import { ALDER_ORBIT_CASE, AUDIT_CHECKLIST_URL, AUDIT_EXAMPLE_URL } from "../../lib/site-content";
+import { ALDER_CASE, AUDIT_CHECKLIST_URL, AUDIT_EXAMPLE_URL } from "../../lib/site-content";
 
 const title = "Google Ads audit checklist";
-const description = "See what Orbit Audits checks in a Google Search audit, from conversion tracking and wasted spend to where there’s room to grow. See a sample finding.";
+const description = "See what Aubit checks in a Google Search audit, from conversion tracking and wasted spend to where there’s room to grow. See a sample finding.";
 
 export const metadata: Metadata = {
   title,
@@ -13,10 +13,10 @@ export const metadata: Metadata = {
     title,
     description,
     url: AUDIT_CHECKLIST_URL,
-    siteName: "Orbit Audits",
+    siteName: "Aubit",
     type: "website",
     locale: "en_GB",
-    images: [{ url: ALDER_ORBIT_CASE.image, alt: ALDER_ORBIT_CASE.imageAlt }],
+    images: [{ url: ALDER_CASE.image, alt: ALDER_CASE.imageAlt }],
   },
 };
 
@@ -150,7 +150,7 @@ export default function AuditChecklistPage() {
           </div>
           <div className="findings-table-wrap" role="region" aria-label="Worked finding from the fictional audit" tabIndex={0}>
             <table className="findings-table">
-              <caption>Worked example from the fictional Alder &amp; Orbit audit</caption>
+              <caption>Worked example from the fictional Alder &amp; Vale audit</caption>
               <thead>
                 <tr>{columns.map(column => <th scope="col" key={column}>{column}</th>)}</tr>
               </thead>
