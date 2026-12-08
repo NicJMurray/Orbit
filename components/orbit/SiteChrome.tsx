@@ -15,13 +15,18 @@ export function Mark({ size = 33 }: { size?: number }) {
     <svg width={size} height={size} viewBox="0 0 48 48" fill="none" aria-hidden="true">
       <circle cx="24" cy="24" r="10.25" stroke="currentColor" strokeWidth="1.6" />
       <ellipse cx="24" cy="24" rx="21" ry="8.8" transform="rotate(-32 24 24)" stroke="currentColor" strokeWidth="1.65" />
-      <circle cx="40.5" cy="13.5" r="3.1" fill="currentColor" />
+      <circle className="orbit-satellite" cx="40.5" cy="13.5" r="3.1" fill="currentColor" />
     </svg>
   );
 }
 
 export function Wordmark() {
-  return <a className="wordmark" href="/" aria-label="Orbit Audits home"><Mark /><span>Orbit<span className="wordmark-audit"> Audits</span><span className="brand-period">.</span></span></a>;
+  return (
+    <a className="wordmark" href="/" aria-label="Aubit home">
+      <Mark />
+      <span><span className="brand-gold">Au</span>bit</span>
+    </a>
+  );
 }
 
 export function SiteHeader() {
@@ -52,7 +57,7 @@ export function SiteFooter() {
         </nav>
       </div>
       <div className="wrap footer-note">
-        <span>© {new Date().getUTCFullYear()} Orbit Audits</span>
+        <span>© {new Date().getUTCFullYear()} Aubit</span>
         <span>Map geometry: Natural Earth</span>
       </div>
     </footer>

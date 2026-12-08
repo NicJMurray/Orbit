@@ -3,12 +3,12 @@ import { newsByMonth, newsDate, newsPath } from "../../lib/paid-search-news";
 import "./news.css";
 
 const title = "Paid search news";
-const description = "Google Ads and paid search updates, with Orbit Audits’ take on what changed and which account decisions it affects.";
+const description = "Google Ads and paid search updates, with Aubit’ take on what changed and which account decisions it affects.";
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: newsPath },
-  openGraph: { title, description, url: newsPath, type: "website" },
+  openGraph: { title, description, url: newsPath, siteName: "Aubit", type: "website" },
 };
 
 export default function NewsIndex() {
@@ -24,7 +24,7 @@ export default function NewsIndex() {
         <div className="wrap">
           <div className="section-heading">
             <h2 id="archive-title">News archive</h2>
-            <p>Grouped by when the news happened. Each article shows when Orbit published its analysis.</p>
+            <p>Grouped by when the news happened. Each article shows when Aubit published its analysis.</p>
           </div>
           <div className="orbit-news-months">
             {newsByMonth().map(({ key, label, stories }) => (

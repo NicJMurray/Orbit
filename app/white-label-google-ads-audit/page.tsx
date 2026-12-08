@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { AUDIT_QUOTE_URLS } from "../../lib/enquiry";
-import { AGENCY_AUDIT_URL, ALDER_ORBIT_CASE, AUDIT_CHECKLIST_URL, AUDIT_EXAMPLE_URL } from "../../lib/site-content";
+import { AGENCY_AUDIT_URL, ALDER_CASE, AUDIT_CHECKLIST_URL, AUDIT_EXAMPLE_URL } from "../../lib/site-content";
 
 const title = "White-label Google Ads audits for agencies";
 const description = "Get an independent Google Search audit under your agency’s branding. Use the interactive report in a pitch, account handover or client review.";
@@ -13,10 +13,10 @@ export const metadata: Metadata = {
     title,
     description,
     url: AGENCY_AUDIT_URL,
-    siteName: "Orbit Audits",
+    siteName: "Aubit",
     type: "website",
     locale: "en_GB",
-    images: [{ url: ALDER_ORBIT_CASE.image, alt: ALDER_ORBIT_CASE.imageAlt }],
+    images: [{ url: ALDER_CASE.image, alt: ALDER_CASE.imageAlt }],
   },
 };
 

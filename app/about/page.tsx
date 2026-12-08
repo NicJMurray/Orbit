@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { ABOUT_URL, AUDIT_EXAMPLE_URL } from "../../lib/site-content";
 
-const title = "About Orbit Audits";
-const description = "Meet Sam and Nic, the team behind Orbit Audits. We review Google Search campaigns for agencies and in-house teams.";
+const title = "About Aubit";
+const description = "Meet Sam and Nic, the team behind Aubit. We review Google Search campaigns for agencies and in-house teams.";
 
 export const metadata: Metadata = {
   title: "About us",
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title,
     description,
     url: ABOUT_URL,
-    siteName: "Orbit Audits",
+    siteName: "Aubit",
     type: "website",
     locale: "en_GB",
   },
@@ -23,8 +23,9 @@ export default function AboutPage() {
     <main id="main-content">
       <section className="hero audit-hero" aria-labelledby="about-title">
         <div className="wrap audit-hero-layout about-hero">
-          <h1 id="about-title">About <em>Orbit Audits</em></h1>
+          <h1 id="about-title">About <em>Aubit</em></h1>
           <p className="hero-intro">We’re Sam and Nic. We run independent Google Search audits for agencies and in-house teams.</p>
+          <p className="about-name">Aubit takes its name from <strong className="brand-gold">Au</strong>, the chemical symbol for gold, and the word audit.</p>
           <div className="hero-actions">
             <a className="button button-lime" href="/contact">Contact us</a>
             <a className="button button-outline" href={AUDIT_EXAMPLE_URL}>View a sample audit</a>

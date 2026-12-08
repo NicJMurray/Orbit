@@ -8,6 +8,7 @@ import {
   AUDIT_EXAMPLE_URL,
   AUDIT_PILLARS,
   FAQ,
+  SITE_ORIGIN,
 } from "../lib/site-content";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
@@ -78,8 +79,9 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "Organization",
-        name: "Orbit Audits",
-        url: "https://orbit.njmurray.com/",
+        name: "Aubit",
+        url: SITE_ORIGIN + "/",
+        logo: SITE_ORIGIN + "/favicon.svg",
         description: "Independent Google Ads audits for agencies and in-house marketing teams.",
       }) }} />
       <section className="hero" aria-labelledby="hero-title">

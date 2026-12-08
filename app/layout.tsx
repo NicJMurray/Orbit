@@ -1,19 +1,20 @@
 import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "../components/orbit/SiteChrome";
+import { ALDER_CASE, SITE_ORIGIN } from "../lib/site-content";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://orbit.njmurray.com"),
-  title: { default: "Orbit Audits | Independent Google Ads & PPC Audits", template: "%s · Orbit Audits" },
+  metadataBase: new URL(SITE_ORIGIN),
+  title: { default: "Aubit | Independent Google Ads & PPC Audits", template: "%s · Aubit" },
   description: "Independent Google Ads and paid search audits for agencies and in-house teams. Find wasted spend, tracking gaps and what to fix first in an interactive report you can keep.",
   icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
   openGraph: {
-    title: "Orbit Audits | Independent Google Ads audits",
+    title: "Aubit | Independent Google Ads audits",
     description: "See where your Google Search spend goes and what to fix first, in an interactive report you can keep.",
-    siteName: "Orbit Audits",
+    siteName: "Aubit",
     type: "website",
     locale: "en_GB",
-    images: [{ url: "/work/alder-and-orbit.webp", alt: "Alder & Orbit, an example Google Ads audit" }],
+    images: [{ url: ALDER_CASE.image, alt: ALDER_CASE.imageAlt }],
   },
 };
 

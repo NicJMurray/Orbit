@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="robots" content="noindex">
-<meta name="description" content="A fictional, interactive Google Search audit for Alder &amp; Orbit.">
+<meta name="description" content="A fictional, interactive Google Search audit for Alder &amp; Vale, prepared by Aubit.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Alder &amp; Orbit — Google Search Audit</title>
+<title>Aubit sample audit · Alder &amp; Vale</title>
 <style>
 :root {
   color-scheme: light;
   --paper: #f4f4ed; --panel: #fdfdf7; --ink: #1b1e17; --muted: #596052;
-  --line: #dedfd3; --dark: #151814; --dark-2: #1e231b; --lime: #d3fa67;
+  --line: #dedfd3; --dark: #151814; --dark-2: #1e231b; --lime: #d3fa67; --gold: #e9c77e;
   --green: #3f663a; --soft-green: #dfe9d4; --coral: #d67966; --soft-coral: #f6e4db;
   --purple: #b7a7ec; --rail: 214px; --top: 65px;
   --sans: "Inter", "Helvetica Neue", Arial, sans-serif;
@@ -48,10 +48,11 @@ main:focus { outline: none; }
 }
 .wordmark { display: flex; align-items: center; gap: 12px; padding: 5px 4px 24px; text-decoration: none; line-height: 1.15; }
 .wordmark strong { display: block; font-size: 12px; letter-spacing: .17em; white-space: nowrap; }
+.wordmark [data-publisher] { color: var(--gold); }
 .wordmark small { display: block; font-size: 12px; color: #afb6a5; margin-top: 5px; }
 .orbit-mark { display: inline-block; flex: 0 0 32px; height: 32px; position: relative; border-radius: 50%; background: var(--lime); transform: rotate(-37deg); }
 .orbit-mark::before { content: ""; position: absolute; inset: 9px 3px; border: 1.5px solid var(--dark); border-radius: 50%; }
-.orbit-mark::after { content: ""; width: 5px; height: 5px; background: var(--dark); border-radius: 50%; position: absolute; left: 8px; top: 8px; }
+.orbit-mark::after { content: ""; width: 5px; height: 5px; background: var(--gold); box-shadow: 0 0 0 1px var(--dark); border-radius: 50%; position: absolute; left: 8px; top: 8px; }
 .navigation { display: grid; gap: 4px; border-top: 1px solid #ffffff18; padding-top: 16px; }
 .navigation a { display: flex; align-items: center; gap: 11px; min-height: 44px; padding: 9px 11px; text-decoration: none; font-size: 13px; font-weight: 650; color: #c5cbbb; border-radius: 7px; white-space: nowrap; transition: background .15s, color .15s; }
 .navigation a:hover { background: #ffffff0e; color: white; }
@@ -604,7 +605,7 @@ dialog::backdrop { background: #131a13ab; backdrop-filter: blur(3px); }
 <aside class="rail" aria-label="Audit navigation">
   <a class="wordmark" href="#overview">
     <span class="orbit-mark" aria-hidden="true"></span>
-    <span><strong>SEARCH AUDIT</strong><small data-client></small></span>
+    <span><strong><span data-publisher hidden></span>SEARCH AUDIT</strong><small data-client></small></span>
   </a>
   <nav class="navigation" id="navigation" aria-label="Audit sections">
     <a href="#overview" data-nav="overview"><i class="nav-icon ni-overview" aria-hidden="true"></i>Overview</a>
@@ -897,7 +898,7 @@ dialog::backdrop { background: #131a13ab; backdrop-filter: blur(3px); }
 <section id="print-brief" class="print-brief" aria-label="Audit brief"></section>
 <!--
 Reusable template. Edit the JSON block audit-data below when preparing a new client file.
-meta and markets define identity, scope, dates, currency, labels, thresholds and featured findings.
+meta and markets define identity, scope, dates, currency, labels, thresholds and featured findings. Set or omit meta.publisher for white-label reports.
 campaigns are the authoritative period totals; daily rows must sum to those totals for both periods.
 terms represent a sample of search terms visible in a report.
 deviceSegments, auctions and measurement are separately scoped evidence; check the Methods dialog.
@@ -908,9 +909,10 @@ Other code and public map geometry are reusable. Never include exports or raw id
 <script type="application/json" id="audit-data">
 {
   "meta": {
-    "client": "Alder & Orbit",
+    "client": "Alder & Vale",
+    "publisher": "Aubit",
     "business": "Direct-to-consumer lighting",
-    "domain": "alderandorbit.example",
+    "domain": "alderandvale.example",
     "locale": "en-GB",
     "currency": "GBP",
     "current": [
@@ -2730,12 +2732,12 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "GB-01",
       "market": "GB",
-      "query": "alder and orbit",
+      "query": "alder and vale",
       "campaign": "GB-BRD",
       "adGroup": "Brand & variants",
       "intent": "Brand",
       "match": "Exact",
-      "keyword": "alder and orbit",
+      "keyword": "alder and vale",
       "keywordMatch": "Exact",
       "action": "Keep",
       "cost": 1758,
@@ -2798,7 +2800,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "GB-05",
       "market": "GB",
-      "query": "alder orbit lamp instructions",
+      "query": "alder vale lamp instructions",
       "campaign": "GB-CAT",
       "adGroup": "Lighting category",
       "intent": "Support",
@@ -2815,7 +2817,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "GB-06",
       "market": "GB",
-      "query": "alder & orbit loam lamp",
+      "query": "alder & vale loam lamp",
       "campaign": "GB-CAT",
       "adGroup": "Lighting category",
       "intent": "Brand",
@@ -2900,12 +2902,12 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "US-01",
       "market": "US",
-      "query": "alder and orbit lighting",
+      "query": "alder and vale lighting",
       "campaign": "US-BRD",
       "adGroup": "Brand & variants",
       "intent": "Brand",
       "match": "Exact",
-      "keyword": "alder and orbit lighting",
+      "keyword": "alder and vale lighting",
       "keywordMatch": "Exact",
       "action": "Keep",
       "cost": 2512,
@@ -2968,7 +2970,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "US-05",
       "market": "US",
-      "query": "alder and orbit warranty",
+      "query": "alder and vale warranty",
       "campaign": "US-CAT",
       "adGroup": "Lighting category",
       "intent": "Support",
@@ -2985,7 +2987,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "US-06",
       "market": "US",
-      "query": "alder orbit portable lamp",
+      "query": "alder vale portable lamp",
       "campaign": "US-CAT",
       "adGroup": "Lighting category",
       "intent": "Brand",
@@ -3070,12 +3072,12 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "CA-01",
       "market": "CA",
-      "query": "alder and orbit canada",
+      "query": "alder and vale canada",
       "campaign": "CA-BRD",
       "adGroup": "Brand & variants",
       "intent": "Brand",
       "match": "Exact",
-      "keyword": "alder and orbit canada",
+      "keyword": "alder and vale canada",
       "keywordMatch": "Exact",
       "action": "Keep",
       "cost": 768,
@@ -3138,7 +3140,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "CA-05",
       "market": "CA",
-      "query": "alder orbit customer service",
+      "query": "alder vale customer service",
       "campaign": "CA-CAT",
       "adGroup": "Lighting category",
       "intent": "Support",
@@ -3155,7 +3157,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "CA-06",
       "market": "CA",
-      "query": "alder orbit canopy pendant",
+      "query": "alder vale canopy pendant",
       "campaign": "CA-CAT",
       "adGroup": "Lighting category",
       "intent": "Brand",
@@ -3240,12 +3242,12 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "DE-01",
       "market": "DE",
-      "query": "alder und orbit",
+      "query": "alder und vale",
       "campaign": "DE-BRD",
       "adGroup": "Brand & variants",
       "intent": "Brand",
       "match": "Exact",
-      "keyword": "alder und orbit",
+      "keyword": "alder und vale",
       "keywordMatch": "Exact",
       "action": "Keep",
       "cost": 904,
@@ -3308,7 +3310,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "DE-05",
       "market": "DE",
-      "query": "alder orbit bedienungsanleitung",
+      "query": "alder vale bedienungsanleitung",
       "campaign": "DE-CAT",
       "adGroup": "Lighting category",
       "intent": "Support",
@@ -3325,7 +3327,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "DE-06",
       "market": "DE",
-      "query": "alder orbit loam tischleuchte",
+      "query": "alder vale loam tischleuchte",
       "campaign": "DE-CAT",
       "adGroup": "Lighting category",
       "intent": "Brand",
@@ -3410,12 +3412,12 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "FR-01",
       "market": "FR",
-      "query": "alder et orbit",
+      "query": "alder et vale",
       "campaign": "FR-BRD",
       "adGroup": "Brand & variants",
       "intent": "Brand",
       "match": "Exact",
-      "keyword": "alder et orbit",
+      "keyword": "alder et vale",
       "keywordMatch": "Exact",
       "action": "Keep",
       "cost": 718,
@@ -3478,7 +3480,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "FR-05",
       "market": "FR",
-      "query": "alder orbit notice lampe",
+      "query": "alder vale notice lampe",
       "campaign": "FR-CAT",
       "adGroup": "Lighting category",
       "intent": "Support",
@@ -3495,7 +3497,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "FR-06",
       "market": "FR",
-      "query": "alder orbit lampe loam",
+      "query": "alder vale lampe loam",
       "campaign": "FR-CAT",
       "adGroup": "Lighting category",
       "intent": "Brand",
@@ -3648,7 +3650,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "NL-05",
       "market": "NL",
-      "query": "alder orbit handleiding",
+      "query": "alder vale handleiding",
       "campaign": "NL-CAT",
       "adGroup": "Lighting category",
       "intent": "Support",
@@ -3665,7 +3667,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "NL-06",
       "market": "NL",
-      "query": "alder orbit loam tafellamp",
+      "query": "alder vale loam tafellamp",
       "campaign": "NL-CAT",
       "adGroup": "Lighting category",
       "intent": "Brand",
@@ -3818,7 +3820,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "ES-05",
       "market": "ES",
-      "query": "alder orbit manual de usuario",
+      "query": "alder vale manual de usuario",
       "campaign": "ES-CAT",
       "adGroup": "Lighting category",
       "intent": "Support",
@@ -3835,7 +3837,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "ES-06",
       "market": "ES",
-      "query": "lámpara loam alder orbit",
+      "query": "lámpara loam alder vale",
       "campaign": "ES-CAT",
       "adGroup": "Lighting category",
       "intent": "Brand",
@@ -3988,7 +3990,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "SE-05",
       "market": "SE",
-      "query": "alder orbit bruksanvisning",
+      "query": "alder vale bruksanvisning",
       "campaign": "SE-CAT",
       "adGroup": "Lighting category",
       "intent": "Support",
@@ -4005,7 +4007,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "SE-06",
       "market": "SE",
-      "query": "alder orbit loam bordslampa",
+      "query": "alder vale loam bordslampa",
       "campaign": "SE-CAT",
       "adGroup": "Lighting category",
       "intent": "Brand",
@@ -4090,12 +4092,12 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "AE-01",
       "market": "AE",
-      "query": "alder and orbit uae",
+      "query": "alder and vale uae",
       "campaign": "AE-BRD",
       "adGroup": "Brand & variants",
       "intent": "Brand",
       "match": "Exact",
-      "keyword": "alder and orbit uae",
+      "keyword": "alder and vale uae",
       "keywordMatch": "Exact",
       "action": "Keep",
       "cost": 276,
@@ -4158,7 +4160,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "AE-05",
       "market": "AE",
-      "query": "alder orbit replacement parts",
+      "query": "alder vale replacement parts",
       "campaign": "AE-CAT",
       "adGroup": "Lighting category",
       "intent": "Support",
@@ -4175,7 +4177,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "AE-06",
       "market": "AE",
-      "query": "alder orbit loam lamp dubai",
+      "query": "alder vale loam lamp dubai",
       "campaign": "AE-CAT",
       "adGroup": "Lighting category",
       "intent": "Brand",
@@ -4430,12 +4432,12 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "AU-01",
       "market": "AU",
-      "query": "alder and orbit australia",
+      "query": "alder and vale australia",
       "campaign": "AU-BRD",
       "adGroup": "Brand & variants",
       "intent": "Brand",
       "match": "Exact",
-      "keyword": "alder and orbit australia",
+      "keyword": "alder and vale australia",
       "keywordMatch": "Exact",
       "action": "Keep",
       "cost": 732,
@@ -4498,7 +4500,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "AU-05",
       "market": "AU",
-      "query": "alder orbit replacement charger",
+      "query": "alder vale replacement charger",
       "campaign": "AU-CAT",
       "adGroup": "Lighting category",
       "intent": "Support",
@@ -4515,7 +4517,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "AU-06",
       "market": "AU",
-      "query": "alder and orbit loam lamp",
+      "query": "alder and vale loam lamp",
       "campaign": "AU-CAT",
       "adGroup": "Lighting category",
       "intent": "Brand",
@@ -4600,12 +4602,12 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "SG-01",
       "market": "SG",
-      "query": "alder and orbit singapore",
+      "query": "alder and vale singapore",
       "campaign": "SG-BRD",
       "adGroup": "Brand & variants",
       "intent": "Brand",
       "match": "Exact",
-      "keyword": "alder and orbit singapore",
+      "keyword": "alder and vale singapore",
       "keywordMatch": "Exact",
       "action": "Keep",
       "cost": 189,
@@ -4668,7 +4670,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "SG-05",
       "market": "SG",
-      "query": "alder orbit lamp repairs",
+      "query": "alder vale lamp repairs",
       "campaign": "SG-CAT",
       "adGroup": "Lighting category",
       "intent": "Support",
@@ -4685,7 +4687,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     {
       "id": "SG-06",
       "market": "SG",
-      "query": "alder orbit canopy pendant singapore",
+      "query": "alder vale canopy pendant singapore",
       "campaign": "SG-CAT",
       "adGroup": "Lighting category",
       "intent": "Brand",
@@ -6779,7 +6781,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
   "auctions": {
     "GB": [
       [
-        "Alder & Orbit",
+        "Alder & Vale",
         52,
         null,
         null,
@@ -6802,7 +6804,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     ],
     "US": [
       [
-        "Alder & Orbit",
+        "Alder & Vale",
         46,
         null,
         null,
@@ -6825,7 +6827,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     ],
     "CA": [
       [
-        "Alder & Orbit",
+        "Alder & Vale",
         56,
         null,
         null,
@@ -6848,7 +6850,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     ],
     "DE": [
       [
-        "Alder & Orbit",
+        "Alder & Vale",
         43,
         null,
         null,
@@ -6871,7 +6873,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     ],
     "FR": [
       [
-        "Alder & Orbit",
+        "Alder & Vale",
         51,
         null,
         null,
@@ -6894,7 +6896,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     ],
     "NL": [
       [
-        "Alder & Orbit",
+        "Alder & Vale",
         50,
         null,
         null,
@@ -6917,7 +6919,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     ],
     "ES": [
       [
-        "Alder & Orbit",
+        "Alder & Vale",
         55,
         null,
         null,
@@ -6940,7 +6942,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     ],
     "SE": [
       [
-        "Alder & Orbit",
+        "Alder & Vale",
         58,
         null,
         null,
@@ -6963,7 +6965,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     ],
     "AE": [
       [
-        "Alder & Orbit",
+        "Alder & Vale",
         51,
         null,
         null,
@@ -6986,7 +6988,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     ],
     "JP": [
       [
-        "Alder & Orbit",
+        "Alder & Vale",
         48,
         null,
         null,
@@ -7009,7 +7011,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     ],
     "AU": [
       [
-        "Alder & Orbit",
+        "Alder & Vale",
         51,
         null,
         null,
@@ -7032,7 +7034,7 @@ Other code and public map geometry are reusable. Never include exports or raw id
     ],
     "SG": [
       [
-        "Alder & Orbit",
+        "Alder & Vale",
         54,
         null,
         null,
@@ -7061,14 +7063,14 @@ Other code and public map geometry are reusable. Never include exports or raw id
     "product": "Loam · Lampe de table sans fil",
     "search": "lampe sans fil pour restaurant",
     "current": {
-      "title": "Lampes de table sans fil | Alder & Orbit",
-      "url": "alderandorbit.example/en-gb/lighting",
+      "title": "Lampes de table sans fil | Alder & Vale",
+      "url": "alderandvale.example/en-gb/lighting",
       "note": "English collection page · GBP prices",
       "pageTitle": "Cordless Table Lamps"
     },
     "proposed": {
       "title": "Lampes sans fil pour restaurants",
-      "url": "alderandorbit.example/fr-fr/lampes-sans-fil",
+      "url": "alderandvale.example/fr-fr/lampes-sans-fil",
       "note": "French collection page · EUR prices",
       "price": "249 €",
       "action": "Voir la collection"
@@ -8485,8 +8487,16 @@ const AuditGlobe = (() => {
 
   function init() {
     const title = `${meta.client} — Google Search Audit`;
-    document.title = title;
-    document.querySelector('meta[name="description"]').content = `${meta.client}. ${meta.scope}. ${meta.fictional ? 'Fictional demonstration.' : ''}`;
+    document.title = meta.publisher ? `${title} · ${meta.publisher}` : title;
+    document.querySelector('meta[name="description"]').content = [
+      `${meta.client}. ${meta.scope}.`,
+      meta.publisher && `Prepared by ${meta.publisher}.`,
+      meta.fictional && 'Fictional demonstration.',
+    ].filter(Boolean).join(' ');
+    all('[data-publisher]').forEach(n => {
+      n.hidden = !meta.publisher;
+      n.textContent = meta.publisher ? `${meta.publisher} · ` : '';
+    });
     all('[data-client]').forEach(n=>n.textContent=meta.client);
     all('[data-business]').forEach(n=>n.textContent=meta.business);
     all('[data-report-type]').forEach(n=>n.textContent=meta.fictional ? 'Fictional demo' : 'Client audit');

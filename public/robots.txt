@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://orbit.njmurray.com/sitemap.xml
+Sitemap: https://aubit.njmurray.com/sitemap.xml

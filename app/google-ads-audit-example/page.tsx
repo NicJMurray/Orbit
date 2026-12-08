@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { AUDIT_QUOTE_URLS } from "../../lib/enquiry";
 import {
   AGENCY_AUDIT_URL,
-  ALDER_ORBIT_CASE,
+  ALDER_CASE,
   AUDIT_CHECKLIST_URL,
   AUDIT_DOWNLOAD_URL,
   AUDIT_EXAMPLE_URL,
@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     title,
     description,
     url: AUDIT_EXAMPLE_URL,
-    siteName: "Orbit Audits",
+    siteName: "Aubit",
     type: "website",
     locale: "en_GB",
-    images: [{ url: ALDER_ORBIT_CASE.image, alt: ALDER_ORBIT_CASE.imageAlt }],
+    images: [{ url: ALDER_CASE.image, alt: ALDER_CASE.imageAlt }],
   },
 };
 
@@ -54,18 +54,18 @@ export default function AuditExamplePage() {
       <section className="hero audit-hero" aria-labelledby="audit-example-title">
         <div className="wrap audit-hero-layout">
           <div>
-            <p className="eyebrow"><span className="eyebrow-mark" aria-hidden="true" /> Alder &amp; Orbit · Fictional example</p>
+            <p className="eyebrow"><span className="eyebrow-mark" aria-hidden="true" /> Alder &amp; Vale · Fictional example</p>
             <h1 id="audit-example-title">Google Ads <em>audit example</em></h1>
             <p className="hero-intro">A fictional lighting retailer runs Google Search campaigns in 12 markets. Which can support more spend?</p>
             <div className="hero-actions">
               <a className="button button-lime" href={AUDIT_URL}>Open the interactive report</a>
-              <a className="button button-outline" href={AUDIT_DOWNLOAD_URL} download="Orbit-Audits-Sample.html">Download HTML</a>
+              <a className="button button-outline" href={AUDIT_DOWNLOAD_URL} download="Aubit-Sample-Audit.html">Download HTML</a>
             </div>
           </div>
           <img
             className="audit-example-image"
-            src={ALDER_ORBIT_CASE.image}
-            alt={ALDER_ORBIT_CASE.imageAlt}
+            src={ALDER_CASE.image}
+            alt={ALDER_CASE.imageAlt}
             width={720}
             height={720}
           />
@@ -94,7 +94,7 @@ export default function AuditExamplePage() {
         <div className="wrap audit-details">
           <div className="section-heading">
             <h2 id="audit-next-title">For your paid media team</h2>
-            <p>Orbit Audits reviews the account and recommends which fixes to prioritise. Your paid media team decides which changes to make and handles implementation.</p>
+            <p>Aubit reviews the account and recommends which fixes to prioritise. Your paid media team decides which changes to make and handles implementation.</p>
             <p className="section-link"><a href={AUDIT_CHECKLIST_URL}>Use the audit checklist</a></p>
           </div>
           <div className="audit-brief">

@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: story.summary,
     alternates: { canonical: url },
     authors: newsAuthors.map(name => ({ name })),
-    openGraph: { title: story.title, description: story.summary, url, type: "article", authors: [...newsAuthors], publishedTime: story.publishedDate },
+    openGraph: { title: story.title, description: story.summary, url, siteName: "Aubit", type: "article", authors: [...newsAuthors], publishedTime: story.publishedDate },
   };
 }
 
@@ -36,7 +36,7 @@ export default async function NewsArticle({ params }: Props) {
             <p className="orbit-news-meta">News date: <time dateTime={story.date}>{newsDate(story.date)}</time> · {story.category}</p>
             <h1 id="story-title">{story.title}</h1>
             <p className="hero-intro">{story.summary}</p>
-            <p className="orbit-news-meta">By {newsAuthors.join(" and ")}, Orbit Audits · Published <time dateTime={story.publishedDate}>{newsDate(story.publishedDate)}</time></p>
+            <p className="orbit-news-meta">By {newsAuthors.join(" and ")}, Aubit · Published <time dateTime={story.publishedDate}>{newsDate(story.publishedDate)}</time></p>
           </div>
         </header>
         <div className="light-section section-space">

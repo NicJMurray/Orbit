@@ -1,9 +1,11 @@
+export const SITE_ORIGIN = "https://aubit.njmurray.com";
+
 export const ABOUT_URL = "/about";
 export const AGENCY_AUDIT_URL = "/white-label-google-ads-audit";
 export const AUDIT_CHECKLIST_URL = "/google-ads-audit-checklist";
 export const AUDIT_EXAMPLE_URL = "/google-ads-audit-example";
-export const AUDIT_URL = "/examples/alder-and-orbit";
-export const AUDIT_DOWNLOAD_URL = "/alder-orbit-audit.html";
+export const AUDIT_URL = "/examples/alder-and-vale";
+export const AUDIT_DOWNLOAD_URL = "/aubit-sample-audit.html";
 
 export const AUDIT_PILLARS = [
   {
@@ -23,12 +25,12 @@ export const AUDIT_PILLARS = [
   },
 ] as const;
 
-export const ALDER_ORBIT_CASE = {
+export const ALDER_CASE = {
   id: "alder",
-  name: "Alder & Orbit",
+  name: "Alder & Vale",
   sector: "Home & lighting",
   category: "Ecommerce",
-  image: "/work/alder-and-orbit.webp",
+  image: "/work/alder-and-vale.webp",
   imageAlt: "A dark green table lamp on a stone plinth",
   headline: "Brand searches hid weaker returns",
   summary: "The audit split brand and non-brand returns by market before recommending where to test more spend.",
@@ -39,7 +41,7 @@ export const ALDER_ORBIT_CASE = {
 } as const;
 
 export const CASES = [
-  ALDER_ORBIT_CASE,
+  ALDER_CASE,
   {
     id: "fellmark",
     name: "Fellmark Athletics",
