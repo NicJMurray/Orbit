@@ -8295,6 +8295,10 @@ const AuditGlobe = (() => {
   function closeDialog() {
     document.querySelector('dialog[open]')?.close();
   }
+  function openPresentation() {
+    renderSlide(0);
+    showDialog('presentation');
+  }
   function detail(title,context,markup) {
     $('detail-title').textContent = title;
     $('detail-context').textContent = context;
@@ -8585,7 +8589,7 @@ const AuditGlobe = (() => {
       if (v.route) { route(v.route); return; }
       if ('search' in v) { renderSearch(); showDialog('search-dialog'); $('global-query').focus(); $('global-query').select(); return; }
       if ('methods' in v) { showDialog('methods-dialog'); return; }
-      if ('present' in v) { renderSlide(0); showDialog('presentation'); return; }
+      if ('present' in v) { openPresentation(); return; }
       if ('compare' in v) {
         $('compare-a').value = ui.atlasMarket;
         if ($('compare-b').value===ui.atlasMarket) $('compare-b').value = markets.find(m=>m.code!==ui.atlasMarket).code;
@@ -8713,6 +8717,7 @@ const AuditGlobe = (() => {
     const initial = location.hash.slice(1);
     if (initial in pages || initial in anchors) route(initial,false);
     else openView('overview','',false);
+    if (!initial && new URLSearchParams(location.search).get('mode')==='present') openPresentation();
   }
   init();
 })();

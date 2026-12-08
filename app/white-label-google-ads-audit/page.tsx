@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { AUDIT_QUOTE_URLS } from "../../lib/enquiry";
-import { AGENCY_AUDIT_URL, ALDER_CASE, AUDIT_CHECKLIST_URL, AUDIT_EXAMPLE_URL } from "../../lib/site-content";
+import { AGENCY_AUDIT_URL, ALDER_CASE, AUDIT_CHECKLIST_URL, AUDIT_EXAMPLE_URL, AUDIT_PRESENT_URL, AUDIT_REPORT_URL } from "../../lib/site-content";
 
 const title = "White-label Google Ads audits for agencies";
-const description = "Get an independent Google Search audit under your agency’s branding. Use the interactive report in a pitch, account handover or client review.";
+const description = "Get a white-label Google Ads audit with interactive charts, a prioritised action plan and built-in Present mode for client pitches and account reviews.";
 
 export const metadata: Metadata = {
   title,
@@ -53,8 +53,9 @@ export default function AgencyAuditPage() {
             <p>One HTML file you can share or present offline.</p>
             <dl>
               <div><dt>Executive summary</dt><dd>The findings that matter most.</dd></div>
-              <div><dt>Interactive evidence</dt><dd>Explore results by campaign and market.</dd></div>
-              <div><dt>Prioritised recommendations</dt><dd>See which fixes to tackle first and how to verify each change.</dd></div>
+              <div><dt>Interactive charts</dt><dd>Explore results by campaign and market, then open the evidence behind each recommendation.</dd></div>
+              <div><dt>Prioritised action plan</dt><dd>See which fixes to tackle first and how to verify each change.</dd></div>
+              <div><dt>Present mode</dt><dd>Take clients through the main findings and decisions in a built-in slide view. <a href={AUDIT_PRESENT_URL}>Try the sample presentation</a>.</dd></div>
             </dl>
           </div>
         </div>
@@ -81,6 +82,7 @@ export default function AgencyAuditPage() {
           <div className="section-heading">
             <h2 id="agency-scope-title">Scope and delivery</h2>
             <p>We check campaign structure, bidding, search terms, ads, landing pages and conversion tracking.</p>
+            <p className="section-link"><a href={AUDIT_REPORT_URL}>Explore the interactive report format</a></p>
             <p className="section-link"><a href={AUDIT_CHECKLIST_URL}>See the audit checklist</a></p>
           </div>
           <div className="audit-brief">

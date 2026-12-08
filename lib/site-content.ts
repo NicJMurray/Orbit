@@ -3,8 +3,10 @@ export const SITE_ORIGIN = "https://aubit.njmurray.com";
 export const ABOUT_URL = "/about";
 export const AGENCY_AUDIT_URL = "/white-label-google-ads-audit";
 export const AUDIT_CHECKLIST_URL = "/google-ads-audit-checklist";
+export const AUDIT_REPORT_URL = "/interactive-ppc-audit-report";
 export const AUDIT_EXAMPLE_URL = "/google-ads-audit-example";
 export const AUDIT_URL = "/examples/alder-and-vale";
+export const AUDIT_PRESENT_URL = AUDIT_URL + "?mode=present";
 export const AUDIT_DOWNLOAD_URL = "/aubit-sample-audit.html";
 
 export const AUDIT_PILLARS = [
@@ -79,7 +81,7 @@ export const FAQ = [
   },
   {
     question: "What will I receive after the audit?",
-    answer: "You get one interactive HTML report with an executive summary, evidence by campaign and market, and prioritised recommendations. You can share the report with your team and open it offline.",
+    answer: "You get one interactive HTML report with an executive summary, an action plan and charts you can explore by campaign and market. You can share it, open it offline and use Present mode to walk through the key findings.",
   },
   {
     question: "Will you make changes in our account?",
@@ -99,6 +101,6 @@ export const FAQ = [
   },
   {
     question: "Do you offer white-label Google Ads audits?",
-    answer: "Yes. Your agency can share or present the report under its own branding and stay the client’s point of contact.",
+    answer: "Yes. Your agency can share the report and use Present mode under its own branding. You stay the client’s point of contact.",
   },
 ] as const;
