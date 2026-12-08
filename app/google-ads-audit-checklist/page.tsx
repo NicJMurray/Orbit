@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { AUDIT_QUOTE_URLS } from "../../lib/enquiry";
-import { ALDER_ORBIT_CASE, AUDIT_CHECKLIST_URL, AUDIT_URL } from "../../lib/site-content";
+import { ALDER_ORBIT_CASE, AUDIT_CHECKLIST_URL, AUDIT_EXAMPLE_URL } from "../../lib/site-content";
 
 const title = "Google Ads audit checklist";
 const description = "See what Orbit Audits checks in a Google Search audit, from conversion tracking and wasted spend to where there’s room to grow. See a sample finding.";
@@ -162,7 +162,7 @@ export default function AuditChecklistPage() {
               </tbody>
             </table>
           </div>
-          <p className="section-link"><a href={AUDIT_URL}>Open the full interactive audit</a></p>
+          <p className="section-link"><a href={AUDIT_EXAMPLE_URL}>See three findings in the sample Google Ads audit</a></p>
         </div>
       </section>
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { AUDIT_QUOTE_URLS } from "../../lib/enquiry";
 import {
   AGENCY_AUDIT_URL,
   ALDER_ORBIT_CASE,
@@ -97,8 +98,10 @@ export default function AuditExamplePage() {
             <p className="section-link"><a href={AUDIT_CHECKLIST_URL}>Use the audit checklist</a></p>
           </div>
           <div className="audit-brief">
-            <h3>Need an audit?</h3>
-            <a className="button button-lime" href="/contact">Get a fixed quote</a>
+            <h3>Want this for your account?</h3>
+            <p>Tell us which markets you run in and what you want to check. You don’t need to send account data to ask for a quote.</p>
+            <a className="button button-lime" href={AUDIT_QUOTE_URLS.brand}>Get a quote for your account</a>
+            <p className="section-link"><a href={AUDIT_QUOTE_URLS.agency}>Get a quote for an agency client</a></p>
             <p className="section-link"><a href={AGENCY_AUDIT_URL}>See white-label audits for agencies</a></p>
           </div>
         </div>
