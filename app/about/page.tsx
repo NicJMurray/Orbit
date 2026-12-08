@@ -23,13 +23,19 @@ export default function AboutPage() {
     <main id="main-content">
       <section className="hero audit-hero" aria-labelledby="about-title">
         <div className="wrap audit-hero-layout about-hero">
-          <h1 id="about-title">About <em>Aubit</em></h1>
-          <p className="hero-intro">We’re Sam and Nic. We run independent Google Search audits for agencies and in-house teams.</p>
-          <p className="about-name">Aubit takes its name from <strong className="brand-gold">Au</strong>, the chemical symbol for gold, and the word audit.</p>
-          <div className="hero-actions">
-            <a className="button button-lime" href="/contact">Contact us</a>
-            <a className="button button-outline" href={AUDIT_EXAMPLE_URL}>View a sample audit</a>
+          <div>
+            <h1 id="about-title">About <em>Aubit</em></h1>
+            <p className="hero-intro">We’re Sam and Nic. We run independent Google Search audits for agencies and in-house teams.</p>
+            <p className="about-name">Aubit takes its name from <strong className="brand-gold">Au</strong>, the chemical symbol for gold, and the word audit.</p>
+            <div className="hero-actions">
+              <a className="button button-gold" href="/contact">Contact us</a>
+              <a className="button button-outline" href={AUDIT_EXAMPLE_URL}>View a sample audit</a>
+            </div>
           </div>
+          <aside className="audit-brief about-principle" aria-labelledby="audit-principle">
+            <h2 id="audit-principle">Evidence you can verify</h2>
+            <p>Our gold standard is a recommendation your team can trace to the account and check once it’s implemented.</p>
+          </aside>
         </div>
       </section>
 

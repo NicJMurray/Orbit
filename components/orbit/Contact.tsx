@@ -8,7 +8,7 @@ export function Contact({ initialSent = false, initialInterest, standalone = fal
     <section className={"contact-section" + (standalone ? " contact-standalone" : "")} id="contact" aria-labelledby="contact-title">
       <div className="wrap contact-layout">
         <div className="contact-copy">
-          <Title id="contact-title">Get a fixed quote<span className="green-period">.</span></Title>
+          <Title id="contact-title">Get a <em>fixed quote</em><span className="gold-period">.</span></Title>
           <p>Tell us what you need reviewed. We’ll reply with the scope, fee and timing.</p>
           <a className="button button-outline" href={ABOUT_URL}>Meet Sam and Nic</a>
           <svg className="contact-orbits" viewBox="0 0 560 340" width="560" height="340" fill="none" aria-hidden="true">

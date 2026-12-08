@@ -1,19 +1,149 @@
-.orbit-news-hero{padding-block:clamp(3.5rem,8vw,7rem)}
-.orbit-news-hero h1{overflow-wrap:anywhere}
-.orbit-news-story{max-width:52rem}
-.orbit-news-story h1{font-size:clamp(2.4rem,5.4vw,5rem)}
-.orbit-news-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
-.orbit-news-list li,.orbit-news-body section{min-width:0}
-.orbit-news-list h4{margin:.35rem 0 .7rem}
-.orbit-news-list h4 a,.orbit-news-body section a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}
-.orbit-news-meta{font-size:.86rem;line-height:1.45}
-.orbit-news-hero .orbit-news-meta{margin:.9rem 0;color:#c8d8c8}
-.orbit-news-body{display:grid;gap:clamp(1.45rem,4vw,2.4rem)}
-.orbit-news-body h2{font-size:clamp(1.45rem,3vw,2.35rem);line-height:1.1;margin-bottom:.75rem}
-.orbit-news-body p,.orbit-news-body li{line-height:1.65;overflow-wrap:anywhere}
-.orbit-news-body p+p{margin-top:.8rem}
-.orbit-news-body ul{padding-left:1.25rem}
-@media(max-width:680px){.orbit-news-list{grid-template-columns:minmax(0,1fr)}}
-.orbit-news-months{display:grid;gap:clamp(1.5rem,4vw,2.5rem)}
-.orbit-news-months section>h3{margin:0 0 .85rem}
-.orbit-news-list h4{font-size:clamp(1.15rem,2.5vw,1.45rem);overflow-wrap:anywhere}
+.orbit-news-hero {
+  padding-block: clamp(3.5rem, 7.6vw, 7.15rem);
+}
+
+.orbit-news-hero h1 {
+  overflow-wrap: anywhere;
+}
+
+.orbit-news-story {
+  max-width: 57rem;
+}
+
+.orbit-news-story h1 {
+  font-size: clamp(2.3rem, 5vw, 4.7rem);
+  text-wrap: pretty;
+}
+
+.orbit-news-back {
+  display: inline-block;
+  margin-bottom: 1.16rem;
+  color: var(--gold-bright);
+  font-size: .92rem;
+  font-weight: 740;
+  text-decoration-color: var(--gold-line);
+}
+
+.orbit-news-meta {
+  font-size: .83rem;
+  line-height: 1.5;
+}
+
+.orbit-news-hero .orbit-news-meta {
+  margin: .85rem 0 0;
+  color: var(--muted);
+}
+
+.orbit-news-hero .orbit-news-meta:first-of-type {
+  color: var(--gold);
+}
+
+.orbit-news-months {
+  display: grid;
+  gap: clamp(1.5rem, 4vw, 3rem);
+}
+
+.orbit-news-months > section {
+  display: grid;
+  grid-template-columns: minmax(9rem, .28fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1rem, 3vw, 3rem);
+  border-top: 1px solid var(--paper-line);
+  padding-top: 1.3rem;
+}
+
+.orbit-news-months section > h3 {
+  color: var(--gold-ink);
+  font-size: clamp(1.05rem, 1.85vw, 1.45rem);
+}
+
+.orbit-news-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .95rem;
+}
+
+.orbit-news-list li {
+  border-top: 2px solid #a9804d;
+}
+
+.orbit-news-list li .orbit-news-meta {
+  color: var(--gold-ink);
+  margin-top: 0;
+}
+
+.orbit-news-list h4 {
+  font: 650 clamp(1.16rem, 2.2vw, 1.52rem)/1.16 var(--display);
+  letter-spacing: -.035em;
+  overflow-wrap: anywhere;
+  margin: .43rem 0 .65rem;
+}
+
+.orbit-news-list h4 a {
+  text-decoration: none;
+}
+
+.orbit-news-list h4 a:hover {
+  color: var(--gold-ink);
+  text-decoration: underline;
+}
+
+.orbit-news-body {
+  display: grid;
+  gap: clamp(1.5rem, 3.6vw, 2.9rem);
+}
+
+.orbit-news-body > section {
+  min-width: 0;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--paper-line);
+}
+
+.orbit-news-body h2 {
+  font-size: clamp(1.52rem, 2.8vw, 2.3rem);
+  letter-spacing: -.04em;
+  line-height: 1.15;
+  margin-bottom: .72rem;
+}
+
+.orbit-news-body p,
+.orbit-news-body li {
+  line-height: 1.72;
+  overflow-wrap: anywhere;
+}
+
+.orbit-news-body p + p {
+  margin-top: .85rem;
+}
+
+.orbit-news-body ul {
+  padding-left: 1.25rem;
+}
+
+.orbit-news-body a {
+  color: var(--gold-ink);
+  font-weight: 685;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
+}
+
+.orbit-news-body aside {
+  border-inline-start: 3px solid #a9804d;
+}
+
+.orbit-news-audit-note strong {
+  display: block;
+  color: var(--gold-ink);
+  margin-bottom: .32rem;
+}
+
+@media (max-width: 850px) {
+  .orbit-news-months > section { grid-template-columns: 1fr; gap: .75rem; }
+}
+
+@media (max-width: 575px) {
+  .orbit-news-list { grid-template-columns: 1fr; }
+}

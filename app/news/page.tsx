@@ -3,7 +3,7 @@ import { newsByMonth, newsDate, newsPath } from "../../lib/paid-search-news";
 import "./news.css";
 
 const title = "Paid search news";
-const description = "Google Ads and paid search updates, with Aubit’ take on what changed and which account decisions it affects.";
+const description = "Google Ads and paid search updates, with Aubit’s take on what changed and which account decisions it affects.";
 export const metadata: Metadata = {
   title,
   description,
@@ -22,7 +22,7 @@ export default function NewsIndex() {
       </section>
       <section className="light-section section-space" aria-labelledby="archive-title">
         <div className="wrap">
-          <div className="section-heading">
+          <div className="section-heading split-heading">
             <h2 id="archive-title">News archive</h2>
             <p>Grouped by when the news happened. Each article shows when Aubit published its analysis.</p>
           </div>

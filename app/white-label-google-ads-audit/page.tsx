@@ -44,7 +44,7 @@ export default function AgencyAuditPage() {
             <h1 id="agency-title">White-label Google Ads audits <em>for agencies</em></h1>
             <p className="hero-intro">We review your client’s Google Search campaigns and deliver an interactive report under your agency’s branding. You stay the client’s point of contact and your paid media team handles any account changes.</p>
             <div className="hero-actions">
-              <a className="button button-lime" href={AUDIT_QUOTE_URLS.agency}>Get a fixed quote</a>
+              <a className="button button-gold" href={AUDIT_QUOTE_URLS.agency}>Get a fixed quote</a>
               <a className="button button-outline" href={AUDIT_EXAMPLE_URL}>View a sample audit</a>
             </div>
           </div>

@@ -32,8 +32,8 @@ export default async function NewsArticle({ params }: Props) {
       <article aria-labelledby="story-title">
         <header className="hero audit-hero">
           <div className="wrap orbit-news-hero orbit-news-story">
-            <p className="section-link"><a href={newsPath}>← All paid search news</a></p>
-            <p className="orbit-news-meta">News date: <time dateTime={story.date}>{newsDate(story.date)}</time> · {story.category}</p>
+            <a className="orbit-news-back" href={newsPath}>All paid search news</a>
+            <p className="orbit-news-meta"><time dateTime={story.date}>{newsDate(story.date)}</time> · {story.category}</p>
             <h1 id="story-title">{story.title}</h1>
             <p className="hero-intro">{story.summary}</p>
             <p className="orbit-news-meta">By {newsAuthors.join(" and ")}, Aubit · Published <time dateTime={story.publishedDate}>{newsDate(story.publishedDate)}</time></p>
@@ -56,7 +56,7 @@ export default async function NewsArticle({ params }: Props) {
               <h2 id="news-takeaway">The takeaway</h2>
               <p>{story.takeaway}</p>
             </aside>
-            {story.auditNote && <p className="orbit-news-meta"><strong>Audit relevance:</strong> {story.auditNote}</p>}
+            {story.auditNote && <p className="orbit-news-audit-note"><strong>Audit relevance</strong> {story.auditNote}</p>}
             <section aria-labelledby="news-sources">
               <h2 id="news-sources">Sources</h2>
               <ul>{story.sources.map(source => <li key={source.href}><a href={source.href}>{source.name}</a></li>)}</ul>

@@ -1,7 +1,9 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { SiteFooter, SiteHeader } from "../components/orbit/SiteChrome";
 import { ALDER_CASE, SITE_ORIGIN } from "../lib/site-content";
 import "./globals.css";
+
+export const viewport: Viewport = { themeColor: "#141210" };
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_ORIGIN),
