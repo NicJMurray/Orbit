@@ -48,7 +48,7 @@ export function ExampleWork() {
           <p className="case-intent">{current.brief}</p>
           <div className="case-insight"><span>What the audit found</span><p>{current.finding}</p></div>
           <div className="case-insight"><span>What to do next</span><p>{current.action}</p></div>
-          <a className="button button-lime" href="/contact">Get a fixed quote</a>
+          <a className="button button-gold" href="/contact">Get a fixed quote</a>
         </div>
       </dialog>
     </>

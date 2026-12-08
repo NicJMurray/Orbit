@@ -21,8 +21,8 @@ const focus = (i: number) => ({
 const initial = focus(0);
 const wrapDistance = (a: number, b: number) => Math.atan2(Math.sin(b - a), Math.cos(b - a));
 const shadows = [
-  "#294838", "#355b49", "#47705a", "#5d8b6a", "#74a37c", "#8db889",
-  "#a9cf9c", "#c6e8ac", "#daf2b9",
+  "#44301f", "#5d432b", "#795735", "#957043", "#b68b51", "#cb9f5e",
+  "#e1b56d", "#efcb8b", "#f8dea6",
 ];
 
 function gridLines() {
@@ -99,8 +99,8 @@ export function Globe() {
     }
     const grids = gridLines();
     const traces = [
-      { angle: -0.43, width: 1.43, height: 0.37, color: "rgba(233,199,126," },
-      { angle: 0.23, width: 1.34, height: 0.45, color: "rgba(174,226,199," },
+      { angle: -0.43, width: 1.43, height: 0.37, color: "rgba(232,189,116," },
+      { angle: 0.23, width: 1.34, height: 0.45, color: "rgba(215,199,173," },
     ];
     const stars = Array.from({ length: 97 }, (_, i) => {
       const fract = (v: number) => v - Math.floor(v);
@@ -144,14 +144,14 @@ export function Globe() {
       ctx.clearRect(0, 0, width, height);
 
       const aura = ctx.createRadialGradient(cx - radius * 0.1, cy, radius * 0.65, cx, cy, radius * 1.72);
-      aura.addColorStop(0, "rgba(120,204,124,.16)");
-      aura.addColorStop(0.64, "rgba(92,143,98,.04)");
-      aura.addColorStop(1, "rgba(67,111,75,0)");
+      aura.addColorStop(0, "rgba(211,155,77,.19)");
+      aura.addColorStop(0.64, "rgba(184,124,60,.05)");
+      aura.addColorStop(1, "rgba(133,86,46,0)");
       ctx.fillStyle = aura;
       ctx.fillRect(0, 0, width, height);
 
       for (const star of stars) {
-        ctx.fillStyle = "rgba(222,253,227," + star.a + ")";
+        ctx.fillStyle = "rgba(246,223,182," + star.a + ")";
         ctx.beginPath();
         ctx.arc(width * star.x, height * star.y, star.s, 0, TAU);
         ctx.fill();
@@ -166,17 +166,17 @@ export function Globe() {
       }
 
       const surface = ctx.createRadialGradient(cx - radius * 0.46, cy - radius * 0.49, radius * 0.04, cx + radius * 0.17, cy + radius * 0.16, radius * 1.18);
-      surface.addColorStop(0, "#315440");
-      surface.addColorStop(0.41, "#18352b");
-      surface.addColorStop(0.82, "#0b1d1c");
-      surface.addColorStop(1, "#0a1512");
+      surface.addColorStop(0, "#493522");
+      surface.addColorStop(0.41, "#2b2117");
+      surface.addColorStop(0.82, "#171411");
+      surface.addColorStop(1, "#100e0c");
       ctx.beginPath();
       ctx.arc(cx, cy, radius, 0, TAU);
       ctx.fillStyle = surface;
       ctx.fill();
 
       ctx.lineWidth = 0.7;
-      ctx.strokeStyle = "rgba(166,215,184,.155)";
+      ctx.strokeStyle = "rgba(232,189,116,.17)";
       ctx.beginPath();
       for (const line of grids) {
         let connected = false;
@@ -216,13 +216,13 @@ export function Globe() {
       }
 
       const edge = ctx.createLinearGradient(cx - radius, cy - radius, cx + radius * 0.9, cy + radius);
-      edge.addColorStop(0, "rgba(196,246,170,.85)");
-      edge.addColorStop(0.32, "rgba(171,228,152,.56)");
-      edge.addColorStop(0.68, "rgba(118,206,159,.20)");
-      edge.addColorStop(1, "rgba(93,165,129,.22)");
+      edge.addColorStop(0, "rgba(251,218,156,.88)");
+      edge.addColorStop(0.32, "rgba(227,174,102,.61)");
+      edge.addColorStop(0.68, "rgba(178,121,62,.21)");
+      edge.addColorStop(1, "rgba(186,137,77,.23)");
       ctx.strokeStyle = edge;
       ctx.lineWidth = 1.28;
-      ctx.shadowColor = "#a9e389";
+      ctx.shadowColor = "#e8bd74";
       ctx.shadowBlur = 9;
       ctx.beginPath();
       ctx.arc(cx, cy, radius + 0.2, 0, TAU);
@@ -241,7 +241,7 @@ export function Globe() {
         const tx = cx + dx * Math.cos(orbit.angle) - dy * Math.sin(orbit.angle);
         const ty = cy + dx * Math.sin(orbit.angle) + dy * Math.cos(orbit.angle);
         ctx.beginPath();
-        ctx.fillStyle = i ? "#b8e5ce" : "#e9c77e";
+        ctx.fillStyle = i ? "#cdbca1" : "#f5d99f";
         ctx.shadowColor = ctx.fillStyle;
         ctx.shadowBlur = 13;
         ctx.arc(tx, ty, i ? 1.9 : 2.65, 0, TAU);
@@ -341,7 +341,7 @@ export function Globe() {
   return (
     <div className="atlas" aria-label="Interactive market explorer with fictional data">
       <div className="atlas-top">
-        <span className="atlas-label"><span className="reticle" aria-hidden="true" /> Market explorer</span>
+        <span className="atlas-label"><span className="reticle" aria-hidden="true" /> Market atlas</span>
         <span className="atlas-demo-tag">Fictional data</span>
       </div>
       <div className="globe-stage" ref={stage}>

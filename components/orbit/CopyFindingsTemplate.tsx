@@ -16,7 +16,7 @@ export function CopyFindingsTemplate({ template }: { template: string }) {
 
   return (
     <div className="findings-copy">
-      <button className="button button-lime" type="button" onClick={copyTemplate}>
+      <button className="button button-gold" type="button" onClick={copyTemplate}>
         Copy findings template
       </button>
       <span role="status">

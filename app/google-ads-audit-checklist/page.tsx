@@ -80,7 +80,7 @@ export default function AuditChecklistPage() {
             <h1 id="checklist-title">Google Ads <em>audit checklist</em></h1>
             <p className="hero-intro">Here’s what we look at when we audit your Google Search campaigns, what we flag and how we decide what’s worth fixing first.</p>
             <div className="hero-actions">
-              <a className="button button-lime" href="#audit-checks">See what we check</a>
+              <a className="button button-gold" href="#audit-checks">See what we check</a>
               <a className="button button-outline" href="#findings-template">See a sample finding</a>
             </div>
           </div>

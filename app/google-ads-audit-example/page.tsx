@@ -56,9 +56,9 @@ export default function AuditExamplePage() {
           <div>
             <p className="eyebrow"><span className="eyebrow-mark" aria-hidden="true" /> Alder &amp; Vale · Fictional example</p>
             <h1 id="audit-example-title">Google Ads <em>audit example</em></h1>
-            <p className="hero-intro">A fictional lighting retailer runs Google Search campaigns in 12 markets. Which can support more spend?</p>
+            <p className="hero-intro">Get your bearings in the market atlas. A fictional lighting retailer runs Google Search campaigns in 12 markets. Which have room for more spend?</p>
             <div className="hero-actions">
-              <a className="button button-lime" href={AUDIT_URL}>Open the interactive report</a>
+              <a className="button button-gold" href={AUDIT_URL}>Open the interactive report</a>
               <a className="button button-outline" href={AUDIT_DOWNLOAD_URL} download="Aubit-Sample-Audit.html">Download HTML</a>
             </div>
           </div>
@@ -100,7 +100,7 @@ export default function AuditExamplePage() {
           <div className="audit-brief">
             <h3>Want this for your account?</h3>
             <p>Tell us which markets you run in and what you want to check. You don’t need to send account data to ask for a quote.</p>
-            <a className="button button-lime" href={AUDIT_QUOTE_URLS.brand}>Get a quote for your account</a>
+            <a className="button button-gold" href={AUDIT_QUOTE_URLS.brand}>Get a quote for your account</a>
             <p className="section-link"><a href={AUDIT_QUOTE_URLS.agency}>Get a quote for an agency client</a></p>
             <p className="section-link"><a href={AGENCY_AUDIT_URL}>See white-label audits for agencies</a></p>
           </div>
