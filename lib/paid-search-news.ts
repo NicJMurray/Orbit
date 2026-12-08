@@ -17,6 +17,86 @@ type Story = {
 
 export const paidSearchNews: Story[] = [
   {
+    "slug": "google-shopping-css-carousel-eea",
+    "date": "2026-12-07",
+    "publishedDate": "2026-12-08",
+    "category": "Google Shopping",
+    "title": "Google’s new Shopping carousel: check your CSS before changing bids",
+    "summary": "Google is starting to change how Shopping ads appear in the EEA. If you sell there, check which comparison shopping service represents you before drawing conclusions from a drop in reach.",
+    "change": [
+      "Google began a reported rollout of a new Shopping carousel on 7 December in the European Economic Area. The UK and Switzerland are outside the reported rollout. According to Google’s notice to some partners and advertisers, comparison shopping services (CSSs) will compete to present the whole carousel. The winning service can reserve some positions and choose whether to share others. The notice describes broader rollout and controls in January, so don’t assume every eligible search has switched.",
+      "Italy has a separate, confirmed change. Google says it will temporarily pause paid Shopping and local inventory ads on Search, Image Search and Lens in Italy by the morning of 16 December, local time. Free listings on Search are unaffected."
+    ],
+    "sections": [
+      {
+        "heading": "Check who represents you in each market",
+        "paragraphs": [
+          "Start with your Merchant Center accounts and map the CSS, campaign and target country. Ask your provider how it plans to use shared and reserved positions as the controls arrive. A UK business selling into France or Germany should check those campaigns even if its UK campaigns are outside this rollout."
+        ]
+      },
+      {
+        "heading": "Keep comparison periods honest",
+        "paragraphs": [
+          "Save a pre-rollout view of paid Shopping impressions, spend, orders and revenue by country. If France loses visibility while UK delivery holds, the rollout is one possible explanation, not proof. Check feed eligibility, stock, promotions and conversion lag before adjusting bids. Annotate Italy separately so a change in where ads can serve doesn’t look like a drop in product demand."
+        ]
+      }
+    ],
+    "auditNote": "Relevant for retailers advertising into the EEA, especially if several CSSs represent the same catalogue or if Italy is a meaningful market.",
+    "takeaway": "Check CSS coverage and annotate country-level changes before increasing bids to recover lost reach.",
+    "sources": [
+      {
+        "name": "Google: CSS programme requirements and Italy notice",
+        "href": "https://support.google.com/css-center/answer/7524491?hl=en-gb"
+      },
+      {
+        "name": "Google: how advertising with comparison shopping services works",
+        "href": "https://support.google.com/merchants/answer/12653197?hl=en-gb"
+      },
+      {
+        "name": "Search Engine Roundtable: Google’s carousel notice and the reported rollout",
+        "href": "https://www.seroundtable.com/css-google-shopping-carousel-changes-42679.html"
+      }
+    ]
+  },
+  {
+    "slug": "google-ads-book-appointment-goal",
+    "date": "2026-11-24",
+    "publishedDate": "2026-12-08",
+    "category": "Google Search measurement",
+    "title": "Google Ads booking goals: a long call isn’t always an appointment",
+    "summary": "Google clarified which actions it groups under Book appointment. Check what each one actually counts before you bid towards the total.",
+    "change": [
+      "Google’s revised guidance, reported on 24 November, explains three ways to track appointments: confirmations from an eligible booking partner, completed bookings on your own site, and calls from ads that meet a duration threshold. The documentation update doesn’t establish that all three are new.",
+      "A customer who books a slot and a customer who stays on the phone for a minute can both count towards the same goal. Google also says healthcare advertisers should not use these booking links or this goal, even if the option is visible."
+    ],
+    "sections": [
+      {
+        "heading": "Compare the actions with the diary",
+        "paragraphs": [
+          "In a fictional account, 16 website confirmations and 24 qualifying calls could appear as 40 appointment conversions. If only eight of those callers booked, that’s 24 appointments, assuming no overlap. Compare call outcomes against your booking system before treating a call threshold as a reliable proxy. Check whether the same booking can appear in more than one tracking source."
+        ]
+      },
+      {
+        "heading": "Review what the campaign actually bids towards",
+        "paragraphs": [
+          "Break out results by conversion action and check the goal settings on the individual campaign, especially if it uses different goals from the account default. If calls are mostly enquiries, keep them visible in reporting rather than assuming they deserve the same bidding weight as confirmed bookings. Where booking numbers are sparse, test any change on one campaign before rolling it out."
+        ]
+      }
+    ],
+    "auditNote": "Useful for eligible service businesses, hotels and venues that take bookings through a mix of their site, a partner and the phone.",
+    "takeaway": "Keep calls and confirmed appointments separate in reporting. Only treat calls as a comparable bidding signal if booking data backs it up.",
+    "sources": [
+      {
+        "name": "Google Ads Help: about the Book appointment conversion goal",
+        "href": "https://support.google.com/google-ads/answer/17199940?hl=en-GB"
+      },
+      {
+        "name": "Search Engine Land: 24 November coverage of the revised guidance",
+        "href": "https://searchengineland.com/google-ads-expands-guidance-on-book-appointment-conversion-goal-502960"
+      }
+    ]
+  },
+  {
     "slug": "google-ads-ai-max-dsa-click-accreditation",
     "date": "2026-11-22",
     "publishedDate": "2026-12-07",
