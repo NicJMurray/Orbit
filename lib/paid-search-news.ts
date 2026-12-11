@@ -17,6 +17,46 @@ type Story = {
 
 export const paidSearchNews: Story[] = [
   {
+    "slug": "google-ads-search-insights-report",
+    "date": "2026-12-09",
+    "publishedDate": "2026-12-11",
+    "category": "Google Search reporting",
+    "title": "Google Ads Search insights: see the query, ad and landing page together",
+    "summary": "Google’s Search insights report shows how searches, ad copy and landing pages fit together. Use it to find where a campaign stops answering the customer’s question.",
+    "change": [
+      "On 9 December, The PPC Times reported finding Google’s documentation for the Search insights report. It brings the search term, the assets shown and the page the visitor reached into one view. Google describes it for Search, including AI Max, and Performance Max. The reporting date isn’t a confirmed rollout date for every account.",
+      "Look under Campaigns, then Insights and reports, for Search insights. This is different from Search terms insights, which groups searches into categories. Here, the useful question is whether the search, the ad and the destination make sense together."
+    ],
+    "sections": [
+      {
+        "heading": "Find out which step went wrong",
+        "paragraphs": [
+          "Take a fictional UK lighting supplier bidding for trade enquiries. Someone searches for “bulk LED panels for offices”. The ad mentions trade quotes, but the visitor lands on a consumer product page with a basket and no quote option. The query and ad are doing their jobs. In that case, the landing page is the first thing to fix, not the bid.",
+          "If the visitor instead reaches the right trade page but the ad promises next-day delivery the supplier can’t offer, start with the copy. And if the query itself is about replacing a single bulb, check how it matched before changing the landing page for everyone."
+        ]
+      },
+      {
+        "heading": "Check what Google changed, not just the total",
+        "paragraphs": [
+          "Use the source columns to see which element was supplied by the advertiser and which was matched, customised or selected by Google’s automation. An impression can enter the Google AI total when just one element was changed. That total doesn’t mean the query, headline and URL were all changed on the same impression.",
+          "Look for the same mismatch across enough traffic to justify a change. Then make one change at a time so you can tell whether it helped. If you’re judging a lead campaign, compare qualified enquiries where you have that data. The report can show which path served; it can’t tell you what would have happened without the automation."
+        ]
+      }
+    ],
+    "auditNote": "Useful in an audit when AI Max or Performance Max sends traffic across several service or product pages, particularly if the pages have different conversion routes.",
+    "takeaway": "Before changing bids, use the query, ad and destination together to work out what needs fixing.",
+    "sources": [
+      {
+        "name": "Google Ads Help: Search insights report",
+        "href": "https://support.google.com/google-ads/answer/18986070?hl=en"
+      },
+      {
+        "name": "The PPC Times: 9 December coverage of the documentation",
+        "href": "https://ppctimes.com/news/google-ads-search-insights-report"
+      }
+    ]
+  },
+  {
     "slug": "google-shopping-css-carousel-eea",
     "date": "2026-12-07",
     "publishedDate": "2026-12-08",
