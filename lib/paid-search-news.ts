@@ -62,9 +62,9 @@ export const paidSearchNews: Story[] = [
     "publishedDate": "2026-12-08",
     "category": "Google Shopping",
     "title": "Google’s new Shopping carousel: check your CSS before changing bids",
-    "summary": "Google is starting to change how Shopping ads appear in the EEA. If you sell there, check which comparison shopping service represents you before drawing conclusions from a drop in reach.",
+    "summary": "Google scheduled changes to how Shopping ads appear in the EEA. If you sell there, check which comparison shopping service represents you before drawing conclusions from a drop in reach.",
     "change": [
-      "Google began a reported rollout of a new Shopping carousel on 7 December in the European Economic Area. The UK and Switzerland are outside the reported rollout. According to Google’s notice to some partners and advertisers, comparison shopping services (CSSs) will compete to present the whole carousel. The winning service can reserve some positions and choose whether to share others. The notice describes broader rollout and controls in January, so don’t assume every eligible search has switched.",
+      "A Google notice quoted by Search Engine Roundtable scheduled 7 December as the start of the new Shopping carousel rollout in the European Economic Area, excluding the UK and Switzerland. Comparison shopping services (CSSs) will compete to present the whole carousel. Google said the default would be a shared carousel with one reserved slot and that controls were due in early January. Use the notice to plan your checks, not as proof that a given market or campaign has switched.",
       "Italy has a separate, confirmed change. Google says it will temporarily pause paid Shopping and local inventory ads on Search, Image Search and Lens in Italy by the morning of 16 December, local time. Free listings on Search are unaffected."
     ],
     "sections": [
@@ -119,7 +119,7 @@ export const paidSearchNews: Story[] = [
       {
         "heading": "Review what the campaign actually bids towards",
         "paragraphs": [
-          "Break out results by conversion action and check the goal settings on the individual campaign, especially if it uses different goals from the account default. If calls are mostly enquiries, keep them visible in reporting rather than assuming they deserve the same bidding weight as confirmed bookings. Where booking numbers are sparse, test any change on one campaign before rolling it out."
+          "Break out results by conversion action and check which goals the campaign uses. A Primary call action can inform bidding when the campaign uses its goal. A Secondary action normally stays in All conversions for observation, but it can still inform bidding if it is included in a custom goal the campaign uses. If calls are mostly enquiries, keep reporting them without assuming they should count the same as confirmed bookings. Where booking numbers are sparse, test any change on one campaign before rolling it out."
         ]
       }
     ],
@@ -129,6 +129,10 @@ export const paidSearchNews: Story[] = [
       {
         "name": "Google Ads Help: about the Book appointment conversion goal",
         "href": "https://support.google.com/google-ads/answer/17199940?hl=en-GB"
+      },
+      {
+        "name": "Google Ads Help: Primary and Secondary conversion actions",
+        "href": "https://support.google.com/google-ads/answer/11461796?hl=en-GB"
       },
       {
         "name": "Search Engine Land: 24 November coverage of the revised guidance",
