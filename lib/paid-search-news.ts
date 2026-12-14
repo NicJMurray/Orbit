@@ -17,6 +17,53 @@ type Story = {
 
 export const paidSearchNews: Story[] = [
   {
+    "slug": "google-search-early-research-ads-pilot",
+    "date": "2026-12-07",
+    "publishedDate": "2026-12-14",
+    "category": "Google Search ads",
+    "title": "Google is testing Search ads for early research questions",
+    "summary": "Google is piloting ads for people still working out what to buy. There’s no confirmed UK launch, but advertisers can already check whether research clicks turn into qualified enquiries or sales.",
+    "change": [
+      "At Fortune Brainstorm AI on 7 December, Google Search chief Nick Fox said Google had started testing ads for the early, exploratory questions people ask in Search. Think “what kind of heat pump works in a Victorian terrace?”, rather than “heat pump installer in Wandsworth”. The first person might buy eventually, but they’re asking for help making a decision, not a quote.",
+      "Fox did not name the participating markets, advertisers or placements. Google separately previewed a format called Conversational Discovery ads in May, but it hasn’t confirmed that this is the same test. There’s no announced UK launch or new campaign setting to switch on."
+    ],
+    "sections": [
+      {
+        "heading": "A different question needs a different landing page",
+        "paragraphs": [
+          "Take a fictional UK heat-pump installer. A visitor asking whether a Victorian terrace is suitable could use a page explaining insulation, where the outdoor unit might go and what a survey would check. Sending that visitor straight to a form asking for a phone number skips the very question that brought them there.",
+          "A visitor looking for a local installer is further along. Show the areas you serve, what the quote covers and how to book a survey. You don’t need to rebuild the whole site. Start with one common research question that your team already answers on sales calls."
+        ]
+      },
+      {
+        "heading": "Measure research clicks without pretending they’re sales",
+        "paragraphs": [
+          "In the search terms you can see, separate research questions from quote-ready ones. Compare how often each group leads to a qualified enquiry or sale, allowing for the time it normally takes customers to decide. Keep views and guide downloads visible, but don’t promote them to bidding goals just to make the research traffic look cheaper.",
+          "Google’s existing documentation says ads in AI Overviews and AI Mode are reported in aggregate with other Search activity, and you can’t target those surfaces exclusively. A jump in longer queries isn’t proof that your account is in Fox’s pilot. Use the review to spot where current spend is useful, not to estimate results for a placement you can’t isolate."
+        ]
+      }
+    ],
+    "takeaway": "Don’t move budget on the strength of a pilot. Find one research question you can answer better than competitors, then see whether those visitors turn into customers before paying for more of them.",
+    "sources": [
+      {
+        "name": "Fortune: Nick Fox’s 7 December Brainstorm AI interview",
+        "href": "https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai/"
+      },
+      {
+        "name": "Search Engine Journal: reporting on the early research ads pilot",
+        "href": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/"
+      },
+      {
+        "name": "Google: the May preview of new Search ad formats",
+        "href": "https://blog.google/products/ads-commerce/google-marketing-live-search-ads/"
+      },
+      {
+        "name": "Google Ads Help: reporting and eligibility for ads in AI-powered Search",
+        "href": "https://support.google.com/google-ads/answer/18826097"
+      }
+    ]
+  },
+  {
     "slug": "google-ads-search-insights-report",
     "date": "2026-12-09",
     "publishedDate": "2026-12-11",
