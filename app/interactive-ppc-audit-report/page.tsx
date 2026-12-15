@@ -3,6 +3,7 @@ import { AUDIT_QUOTE_URLS } from "../../lib/enquiry";
 import {
   AGENCY_AUDIT_URL,
   ALDER_CASE,
+  AUDIT_CHECKLIST_URL,
   AUDIT_EXAMPLE_URL,
   AUDIT_PRESENT_URL,
   AUDIT_REPORT_URL,
@@ -11,7 +12,7 @@ import {
 import "./report.css";
 
 const title = "Interactive PPC audit report for Google Ads";
-const description = "Explore an interactive Google Ads audit report with visual PPC performance charts, prioritised recommendations, a 90-day plan and Present mode.";
+const description = "See an interactive PPC audit report for Google Ads, with sample findings, charts and a 90-day plan. Download a worksheet to structure your own audit.";
 
 export const metadata: Metadata = {
   title,
@@ -104,6 +105,7 @@ export default function InteractiveAuditReport() {
               </li>
             ))}
           </ul>
+          <p className="section-link"><a href={AUDIT_CHECKLIST_URL}>Use the Google Ads audit checklist</a> or <a href="/google-ads-audit-worksheet.csv" download>download the report worksheet (CSV)</a>.</p>
         </div>
       </section>
 

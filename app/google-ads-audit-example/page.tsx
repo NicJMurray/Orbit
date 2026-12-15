@@ -58,7 +58,7 @@ export default function AuditExamplePage() {
           <div>
             <p className="eyebrow"><span className="eyebrow-mark" aria-hidden="true" /> Alder &amp; Vale · Fictional example</p>
             <h1 id="audit-example-title">Google Ads <em>audit example</em></h1>
-            <p className="hero-intro">Get your bearings in the market atlas for a fictional lighting retailer. Compare 12 markets, explore the evidence behind the top fixes and see which campaigns have room for more spend.</p>
+            <p className="hero-intro">See how a Google Ads audit flags duplicate purchases, blocked product searches and brand traffic that masks weaker results. The fictional report includes charts for 12 markets.</p>
             <div className="hero-actions">
               <a className="button button-gold" href={AUDIT_URL}>Open the interactive report</a>
               <a className="button button-outline" href={AUDIT_DOWNLOAD_URL} download="Aubit-Sample-Audit.html">Download HTML</a>
@@ -78,7 +78,7 @@ export default function AuditExamplePage() {
       <section className="light-section section-space" aria-labelledby="audit-findings-title">
         <div className="wrap">
           <div className="section-heading">
-            <h2 id="audit-findings-title">What the audit found</h2>
+            <h2 id="audit-findings-title">Three findings and how to verify the fixes</h2>
           </div>
           <ol className="process-grid audit-cards">
             {findings.map(finding => (

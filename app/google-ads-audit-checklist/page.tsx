@@ -3,7 +3,7 @@ import { AUDIT_QUOTE_URLS } from "../../lib/enquiry";
 import { ALDER_CASE, AUDIT_CHECKLIST_URL, AUDIT_EXAMPLE_URL, AUDIT_REPORT_URL } from "../../lib/site-content";
 
 const title = "Google Ads audit checklist";
-const description = "See what Aubit checks in a Google Search audit, from conversion tracking and wasted spend to where there’s room to grow. See a sample finding.";
+const description = "Use this eight-point Google Ads audit checklist and download the CSV worksheet. Check conversion tracking, search terms and budgets, then prioritise each fix.";
 
 export const metadata: Metadata = {
   title,
@@ -78,10 +78,10 @@ export default function AuditChecklistPage() {
         <div className="wrap audit-hero-layout">
           <div>
             <h1 id="checklist-title">Google Ads <em>audit checklist</em></h1>
-            <p className="hero-intro">Here’s what we look at when we audit your Google Search campaigns, what we flag and how we decide what’s worth fixing first.</p>
+            <p className="hero-intro">Work through eight checks for Google Search campaigns. Use the worksheet to record evidence, prioritise fixes and agree how to verify them.</p>
             <div className="hero-actions">
-              <a className="button button-gold" href="#audit-checks">See what we check</a>
-              <a className="button button-outline" href="#findings-template">See a sample finding</a>
+              <a className="button button-gold" href="/google-ads-audit-worksheet.csv" download>Download the worksheet (CSV)</a>
+              <a className="button button-outline" href="#audit-checks">See the eight checks</a>
             </div>
           </div>
           <aside className="audit-brief" aria-labelledby="checklist-prep-title">
