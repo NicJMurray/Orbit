@@ -64,6 +64,7 @@ export default function AuditExamplePage() {
               <a className="button button-outline" href={AUDIT_DOWNLOAD_URL} download="Aubit-Sample-Audit.html">Download HTML</a>
             </div>
             <p className="section-link"><a href={AUDIT_PRESENT_URL}>Open the sample in Present mode</a></p>
+            <p className="section-link"><a href={AUDIT_QUOTE_URLS.agency}>Get a quote for an agency client</a></p>
           </div>
           <img
             className="audit-example-image"
