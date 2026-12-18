@@ -17,6 +17,59 @@ type Story = {
 
 export const paidSearchNews: Story[] = [
   {
+    "slug": "google-ads-ai-max-final-url-expansion-tracking",
+    "date": "2026-12-15",
+    "publishedDate": "2026-12-18",
+    "category": "Google Search measurement",
+    "title": "Google Ads AI Max: test tracking when the landing page changes",
+    "summary": "Google is making it easier to see where AI Max sends clicks. Check that an expanded destination loads, retains the tracking data you expect and records the right conversion before judging its performance.",
+    "change": [
+      "Google’s ads liaison, Ginny Marvin, announced four AI Max workflow changes this week, first reported on 15 December. Two matter if you use Final URL expansion: links in the Search terms and Asset reports are opening directly to the live destinations, and a new banner recommends the Final URL suffix rather than a tracking template when URL expansion or page feeds are enabled.",
+      "These changes are rolling out. Don’t assume every account already has the banner or updated links. Final URL expansion can send someone to a different page on your site from the one you entered in the ad. Seeing that page open from a report tells you it loads from the report. It doesn’t tell you whether the ad click was tracked."
+    ],
+    "sections": [
+      {
+        "heading": "Test one fixed URL and one expanded URL",
+        "paragraphs": [
+          "Take a fictional UK running shop. Its ad normally points to /running-shoes, but AI Max picks /trail-shoes for a more specific query. That can be a better destination. Check both pages so you can tell whether a problem affects only the expanded path or the whole account.",
+          "First, check that the expanded page loads and answers the query. Next, verify that the identifiers your measurement setup relies on survive any redirects. Finally, run a controlled test with your tracking owner to check that the purchase or enquiry is recorded once and lands in the expected reporting source. A page can pass the first test and fail the other two. Don’t click your own live ads or count test orders as real sales."
+        ]
+      },
+      {
+        "heading": "Read the banner before you replace the template",
+        "paragraphs": [
+          "A suffix adds parameters to the landing-page URL. A tracking template can also do a job for a separate click-measurement provider. Before switching, check what the effective template does and where it’s set. A campaign-level change can miss a more specific override, and moving parameters doesn’t replace a vendor’s tracking call.",
+          "Google warns that incompatible templates can cause expanded pages to return a 404. If you need to keep a template, check it against Google’s dynamic-URL guidance and confirm compatibility with your tracking provider. Use the Google Ads Test button to check how the URL is assembled, then verify the conversion separately. A successful URL test isn’t proof of attribution."
+        ]
+      },
+      {
+        "heading": "Fix the measurement gap before you move budget",
+        "paragraphs": [
+          "If the trail page is getting visits but seems to produce no sales, check where the evidence stops. If test purchases show up in the order system but not in the intended reporting source, you have a measurement problem to resolve before judging the page. If both paths measure correctly, compare actual sales or qualified enquiries and give them time to come through. A report link can help you find the issue; it can’t tell you whether URL expansion caused a lift."
+        ]
+      }
+    ],
+    "takeaway": "Pick one expanded URL and prove three things in order: the page works, the tracking survives and the right conversion is recorded. Then decide whether the destination is earning its spend.",
+    "sources": [
+      {
+        "name": "Ginny Marvin, Google Ads liaison: AI Max workflow announcement",
+        "href": "https://www.linkedin.com/posts/ginnymarvin_googleads-ppc-aimax-share-7538649645636493314-ngh2/"
+      },
+      {
+        "name": "Search Engine Journal: 15 December reporting on the rollout",
+        "href": "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/"
+      },
+      {
+        "name": "Google Ads Help: AI Max and dynamic landing-page tracking",
+        "href": "https://support.google.com/google-ads/answer/15910187?hl=en"
+      },
+      {
+        "name": "Google Ads Help: URL options and the Test button",
+        "href": "https://support.google.com/google-ads/answer/6076199?hl=en"
+      }
+    ]
+  },
+  {
     "slug": "google-search-early-research-ads-pilot",
     "date": "2026-12-07",
     "publishedDate": "2026-12-14",
