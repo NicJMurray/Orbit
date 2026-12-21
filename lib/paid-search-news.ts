@@ -17,6 +17,63 @@ type Story = {
 
 export const paidSearchNews: Story[] = [
   {
+    "slug": "google-merchant-center-uk-energy-labels",
+    "date": "2026-12-14",
+    "publishedDate": "2026-12-21",
+    "category": "Google Shopping",
+    "title": "Google Merchant Center adds UK energy label fields for checkout",
+    "summary": "Google has documented how to supply a UK energy label and product sheet for eligible checkout flows. For Shopping advertisers, the first job is checking the product feed, not changing bids.",
+    "change": [
+      "A 14 December change to Google’s Merchant Center product data specification, spotted by The PPC Times and reported by PPC News Feed on 18 December, adds UK energy label values to the certification attribute. Google’s separate UK guide explains how eligible products can show the label and product information sheet before purchase in a Universal Commerce Protocol (UCP) checkout flow.",
+      "This is a documentation change, not an announcement that checkout on Google is live for all UK retailers. Google’s published checkout overview still lists the US, Canada and Australia for participating merchants and partners, not the UK. The new label and document links are described for eligible checkout flows; they aren’t a blanket new requirement for every UK Shopping campaign."
+    ],
+    "sections": [
+      {
+        "heading": "An energy grade doesn’t replace the product documents",
+        "paragraphs": [
+          "If you sell energy-labelled appliances, the UK guide distinguishes the grade from two pieces of evidence: the image showing both the Great Britain and EU labels side by side, for the relevant markets, and an English product information sheet for that exact model. In an eligible flow, being able to supply the grade doesn’t remove the need for those links.",
+          "Google describes three ways to supply the grade: in the certification value, through legacy energy-class fields, or by relying on an existing EU EPREL entry if the grades match. The matching-grade exception is about the grade only. Don’t read it as permission to reuse the EU label in place of the two-label image."
+        ]
+      },
+      {
+        "heading": "Test the model, not just the feed field",
+        "paragraphs": [
+          "Take a fictional retailer selling two nearly identical washing machines, one rated A and the other B. A shared document URL from the supplier might open perfectly and still describe the wrong machine. Pick one product ID for each model and trace it from the supplier’s GTIN and model number to the label image and the information sheet. Check the rating in all three places before mapping the rest of the range.",
+          "Then test a small group in Merchant Center. Confirm Google has processed the intended fields for the intended item and check for item-level issues. If the account actually has eligible checkout enabled, separately verify what a shopper can see before buying. A valid link in an exported spreadsheet is not proof that the right document appears to the customer."
+        ]
+      },
+      {
+        "heading": "Keep a checkout change separate from a Shopping performance change",
+        "paragraphs": [
+          "Don’t move bids or replace every legacy field because a Help page changed. If affected items lose Shopping traffic, check whether those products are still eligible for ads, in stock and showing the correct price. Compare them with unaffected products before blaming the certification update. Feed preparation and diagnosing lost ad delivery are two different jobs."
+        ]
+      }
+    ],
+    "takeaway": "Start with one high-volume product family. Match each label and product sheet to the exact model, check the processed feed, and verify checkout eligibility before treating this as a live UK rollout.",
+    "sources": [
+      {
+        "name": "Google Merchant Center: UK energy labelling guidance for eligible checkout",
+        "href": "https://support.google.com/merchants/answer/18864414"
+      },
+      {
+        "name": "Google Merchant Center: product data specification",
+        "href": "https://support.google.com/merchants/answer/7052112?hl=en-GB"
+      },
+      {
+        "name": "Google Merchant Center: checkout availability and eligibility",
+        "href": "https://support.google.com/merchants/answer/16837055?hl=en"
+      },
+      {
+        "name": "The PPC Times: 14 December specification change",
+        "href": "https://ppctimes.com/news/merchant-center-uk-energy-label-certification"
+      },
+      {
+        "name": "PPC News Feed: 18 December coverage",
+        "href": "https://ppcnewsfeed.com/ppc-news/2026-12/uk-energy-labels-added-to-merchant-center-certification/"
+      }
+    ]
+  },
+  {
     "slug": "google-ads-ai-max-final-url-expansion-tracking",
     "date": "2026-12-15",
     "publishedDate": "2026-12-18",
