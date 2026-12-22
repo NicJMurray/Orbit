@@ -24,6 +24,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en-GB">
       <body>
+        <script defer src="https://collect.njmurray.com/tracker.js" />
         <a href="#main-content" className="skip-link">Skip to content</a>
         <SiteHeader />
         {children}
