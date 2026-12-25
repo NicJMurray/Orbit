@@ -17,6 +17,63 @@ type Story = {
 
 export const paidSearchNews: Story[] = [
   {
+    "slug": "google-ads-smart-campaigns-performance-max",
+    "date": "2026-12-23",
+    "publishedDate": "2026-12-25",
+    "category": "Google Ads campaign types",
+    "title": "Google Ads directs new Smart campaigns to Performance Max",
+    "summary": "Google’s updated guidance sends new Smart campaign advertisers to Performance Max. Existing Smart campaigns can still be managed, and keyword-led Search remains an option worth considering.",
+    "change": [
+      "On 23 December, Search Engine Land reported that Google had revised the Help pages for Smart campaigns. The documentation now sends advertisers starting a new campaign to Performance Max, while retaining the instructions for managing existing Smart campaigns. Google has not given a shutdown date in this guidance. The reporting date is not a confirmed deadline or a universal account rollout date.",
+      "Google had already announced that creating Smart campaigns through its Ads API would end on 23 September 2026. The December change makes the direction clearer to advertisers using the Help Centre, rather than announcing a brand-new API restriction."
+    ],
+    "sections": [
+      {
+        "heading": "Choose the campaign for the job, not the setup wizard",
+        "paragraphs": [
+          "Smart campaigns already offered automated delivery beyond Search, so this isn't a move from Search-only advertising to multiple channels. Performance Max uses your conversion objectives, creative assets and other inputs to allocate spend across Google inventory. That is useful when the business genuinely wants reach across formats, but it changes the questions you need to ask about performance.",
+          "Take a fictional locksmith covering three London boroughs. Most of its useful enquiries come from people who need an emergency callout. Compare a keyword-led Search campaign, with relevant terms, location settings and search exclusions, against the case for expanding across channels with Performance Max. Google still documents Search as an available campaign type. If the goal-guided setup only offers Performance Max, Google suggests choosing the option to create a campaign without goal guidance to see available formats."
+        ]
+      },
+      {
+        "heading": "Don't confuse a cheap enquiry with a customer",
+        "paragraphs": [
+          "Imagine the locksmith's existing Smart campaign records 40 calls from £400 of spend, but only ten turn into jobs. The cost per call is £10, while the cost per actual job is £40. A replacement campaign that generates cheaper calls could make the business worse off if more are for jobs outside the coverage area or for services it doesn't offer.",
+          "Before starting a test, record the existing campaign's spend, useful enquiries and completed jobs over a representative period. Check what the new campaign is actually optimising for, whether calls from relevant locations are measured reliably, and whether your business can connect them to booked work. Keep the definition of a useful enquiry consistent between campaigns."
+        ]
+      },
+      {
+        "heading": "Keep the existing campaign until there is a reason to change it",
+        "paragraphs": [
+          "There is no need to switch off a working Smart campaign on the strength of a documentation notice. If you want to evaluate an alternative, allocate a defined test budget without accidentally doubling your overall spend. Allow for conversion delay and seasonal demand, and judge the result against the old campaign's business outcomes rather than a promising first few days of platform reporting."
+        ]
+      }
+    ],
+    "takeaway": "Existing Smart campaigns are not being shut down on an announced date. For a new campaign, choose between keyword-led Search and Performance Max based on the demand you need to capture, the assets you have and the outcome you can actually measure.",
+    "sources": [
+      {
+        "name": "Google Ads Help: updated Smart campaign guidance",
+        "href": "https://support.google.com/google-ads/answer/7459237?hl=en_topic"
+      },
+      {
+        "name": "Google Ads Developer Blog: September Smart campaign API change",
+        "href": "https://ads-developers.googleblog.com/2026/06/changes-to-support-for-smart-campaigns.html"
+      },
+      {
+        "name": "Google Ads Help: choosing the right campaign type",
+        "href": "https://support.google.com/google-ads/answer/2567043?hl=en-GB"
+      },
+      {
+        "name": "Google Ads Help: creating Performance Max campaigns",
+        "href": "https://support.google.com/google-ads/answer/10724896?hl=en-GB"
+      },
+      {
+        "name": "Search Engine Land: 23 December reporting",
+        "href": "https://searchengineland.com/google-ads-replaces-smart-campaigns-with-performance-max-for-new-campaigns-504952"
+      }
+    ]
+  },
+  {
     "slug": "google-merchant-center-uk-energy-labels",
     "date": "2026-12-14",
     "publishedDate": "2026-12-21",
