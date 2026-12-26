@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { newsAuthors, newsDate, newsPath, paidSearchNews } from "../../../lib/paid-search-news";
+import { AUDIT_CHECKLIST_URL } from "../../../lib/site-content";
 import "../news.css";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -55,6 +56,7 @@ export default async function NewsArticle({ params }: Props) {
             <aside className="audit-card" aria-labelledby="news-takeaway">
               <h2 id="news-takeaway">The takeaway</h2>
               <p>{story.takeaway}</p>
+              <p>Review your own Search campaigns with our <a href={AUDIT_CHECKLIST_URL}>Google Ads audit checklist and worksheet</a>.</p>
             </aside>
             {story.auditNote && <p className="orbit-news-audit-note"><strong>Audit relevance</strong> {story.auditNote}</p>}
             <section aria-labelledby="news-sources">
