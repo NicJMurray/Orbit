@@ -17,6 +17,68 @@ type Story = {
 
 export const paidSearchNews: Story[] = [
   {
+    "slug": "google-ads-dynamic-callouts-as-headlines",
+    "date": "2026-12-23",
+    "publishedDate": "2026-12-28",
+    "category": "Google Ads Search",
+    "title": "Google Ads dynamic callouts can now appear as Search ad headlines",
+    "summary": "Google’s updated Search ad guidance allows website-derived callouts to occupy headline positions. Advertisers should check the messages Google generates, especially where prices, offers or eligibility vary.",
+    "change": [
+      "On 23 December, Search Engine Journal highlighted changes to Google's dynamic callout documentation. Google's broader asset flexibility guidance dates the change to November 2026: a callout, site name or domain can be used in a headline slot. Across the headline positions, at most one such additional asset can appear at a time. Google may instead place that asset at the start of the description when it predicts a better result.",
+      "That is a change in how assets can be presented, not an announcement that every Search ad will now use a dynamic headline. Dynamic callouts are generated from website content and can appear in addition to, or instead of, callouts you have written. This matters because a message previously treated as supporting copy can become one of the most prominent parts of the ad."
+    ],
+    "sections": [
+      {
+        "heading": "The risk is not just the copy you wrote",
+        "paragraphs": [
+          "Think of a fictional furniture retailer running separate Search campaigns for sofas and dining tables. During December it offered free delivery on selected sofas, but the promotion has ended. If the old offer is still described on its website, a generated callout promoting free delivery could give a customer the wrong expectation if it is selected. A headline makes that mismatch especially noticeable. The first fix is to correct the underlying page and review the generated asset, not simply rewrite the responsive search ad.",
+          "This is worth checking for January sale launches too. Terms such as a minimum spend, regional restrictions or products excluded from a promotion need to be accurate wherever customers encounter them. Review account-level assets as well as the copy attached to individual ad groups. Dynamic callouts and campaign-level text customisation are separate controls, even though both can introduce Google-generated wording."
+        ]
+      },
+      {
+        "heading": "Choose the smallest control that solves the problem",
+        "paragraphs": [
+          "In Google Ads, open Assets, choose Callout and filter the creator to Google AI to find generated callouts. Pause an unsuitable asset if the message might become useful again, or remove it if it should not return. Google does not allow individual dynamic callouts to be edited; you can create a separate manual callout instead. If generated callouts are consistently unsuitable, the account-level automated asset settings allow the type to be disabled.",
+          "For ads where the headline wording must remain controlled, Google also documents pinning manual assets to all three headline positions to prevent a callout taking one of those slots. That limits the possible ad combinations, so reserve it for a real brand or compliance requirement rather than applying it to every campaign by default. A dynamic callout opt-out does not remove manually created callouts from headline eligibility."
+        ]
+      },
+      {
+        "heading": "Measure against useful traffic, not just more clicks",
+        "paragraphs": [
+          "Use asset reporting and the responsive search ad combinations report to establish what messages have actually been shown, where the available reporting allows. The fact that an asset appears in ads with a higher conversion rate does not prove it caused the improvement; Google selects combinations for different searches and circumstances.",
+          "For example, if a retailer spends £500 and gets 200 clicks with ten sales, its cost per sale is £50. If more prominent promotional copy brings 250 clicks for the same spend but only eight sales, the cost per sale rises to £62.50. That hypothetical result is a reason to investigate the promise and the traffic, not a forecast of how dynamic callouts will perform. Compare like-for-like campaign results with conversion delay and January demand in mind."
+        ]
+      }
+    ],
+    "takeaway": "Check automatically generated callouts alongside your manually approved copy. Fix misleading messages at source and use asset-level controls first; pin or disable more broadly only where the advertiser genuinely needs that level of control.",
+    "sources": [
+      {
+        "name": "Google Ads Help: increased asset flexibility (November 2026 update)",
+        "href": "https://support.google.com/google-ads/answer/15967262"
+      },
+      {
+        "name": "Google Ads Help: dynamic callouts and controls",
+        "href": "https://support.google.com/google-ads/answer/6292940?hl=en-GB"
+      },
+      {
+        "name": "Google Ads Help: manual callout assets",
+        "href": "https://support.google.com/google-ads/answer/6079510?hl=en-GB"
+      },
+      {
+        "name": "Google Ads Help: text customisation frequently asked questions",
+        "href": "https://support.google.com/google-ads/answer/16740321?hl=en-GB"
+      },
+      {
+        "name": "Google Ads Help: responsive search ad combinations report",
+        "href": "https://support.google.com/google-ads/answer/11894820?hl=en-GB"
+      },
+      {
+        "name": "Search Engine Journal: 23 December reporting on dynamic callout headlines",
+        "href": "https://www.searchenginejournal.com/dynamic-callouts-can-now-run-as-google-ads-headlines/602821/"
+      }
+    ]
+  },
+  {
     "slug": "google-ads-smart-campaigns-performance-max",
     "date": "2026-12-23",
     "publishedDate": "2026-12-25",
