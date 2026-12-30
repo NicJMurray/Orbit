@@ -55,6 +55,9 @@ export default async function NewsArticle({ params }: Props) {
             <aside className="audit-card" aria-labelledby="news-takeaway">
               <h2 id="news-takeaway">The takeaway</h2>
               <p>{story.takeaway}</p>
+              {story.slug === "google-ads-smart-campaigns-performance-max" && (
+                <p><a href="/google-ads-audit-example#audit-findings-title">See what a Google Ads audit checks before you change campaigns</a>. This fictional Search audit illustrates the evidence an audit can uncover.</p>
+              )}
             </aside>
             {story.auditNote && <p className="orbit-news-audit-note"><strong>Audit relevance</strong> {story.auditNote}</p>}
             <section aria-labelledby="news-sources">
