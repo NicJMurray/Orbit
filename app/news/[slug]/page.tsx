@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { newsAuthors, newsDate, newsPath, paidSearchNews } from "../../../lib/paid-search-news";
+import { SITE_ORIGIN } from "../../../lib/site-content";
 import "../news.css";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -27,8 +28,23 @@ export default async function NewsArticle({ params }: Props) {
   const { slug } = await params;
   const story = paidSearchNews.find(item => item.slug === slug);
   if (!story) notFound();
+  const articleUrl = `${SITE_ORIGIN}${newsPath}/${story.slug}`;
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: story.title,
+    description: story.summary,
+    datePublished: story.publishedDate,
+    author: newsAuthors.map(name => ({ "@type": "Person", name })),
+    publisher: { "@type": "Organization", name: "Aubit", url: SITE_ORIGIN + "/" },
+    mainEntityOfPage: articleUrl,
+    url: articleUrl,
+    articleSection: story.category,
+    inLanguage: "en-GB",
+  };
   return (
     <main id="main-content">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, "\\u003c") }} />
       <article aria-labelledby="story-title">
         <header className="hero audit-hero">
           <div className="wrap orbit-news-hero orbit-news-story">
