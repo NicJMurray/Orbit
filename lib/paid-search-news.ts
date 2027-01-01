@@ -17,6 +17,64 @@ type Story = {
 
 export const paidSearchNews: Story[] = [
   {
+    "slug": "google-ads-lead-form-assets-search-eligibility",
+    "date": "2026-12-29",
+    "publishedDate": "2027-01-01",
+    "category": "Google Ads Search",
+    "title": "Google Ads clarifies when Search ad headlines open lead forms",
+    "summary": "Google has expanded its lead form documentation, including eligibility and the role of conversion goals. A cheaper form submission is only useful if it becomes a worthwhile enquiry.",
+    "change": [
+      "On 29 December, Search Engine Roundtable reported expanded Google Ads guidance on lead form assets and a new guide to using them with responsive search ads. The practical distinction is between an optional form attached to a Search ad and a format in which clicking the headline opens Google's own form instead of the advertiser's website.",
+      "The updated guidance gives the latter format additional eligibility conditions, including more than US$1,000 in account spend or more than US$15,000 across accounts, advertiser verification, suitable responsive search ads and conversion-focused bidding. The existing policy page also retains a higher total-spend route alongside the lower-spend eligibility provision. These are documented conditions, not a guarantee of access or a new charge for every lead form. The reporting date is not a confirmed rollout date."
+    ],
+    "sections": [
+      {
+        "heading": "Decide where the enquiry should begin",
+        "paragraphs": [
+          "According to Google's expanded guide, an eligible campaign optimising solely for its Google-hosted form submission goal uses the headline-to-form experience when the ad serves. A campaign that also optimises for other conversions can use a button, extension or the direct form format, subject to eligibility and Google's auction decisions. Where the form appears as a button or extension, the headline can still take the customer to the advertiser's site.",
+          "Don't remove an existing website enquiry or phone-call goal just to force the new format. A business selling fitted office furniture may need prospects to see its portfolio, delivery areas and project sizes before asking for a quote. For that business, a short form in the ad has a different job from the landing page, especially for complicated or expensive purchases."
+        ]
+      },
+      {
+        "heading": "Make the qualification meaningful",
+        "paragraphs": [
+          "Google's guidance also describes phone verification, custom questions, qualifying responses and conditional answers. The point of these controls is to capture useful information without turning a simple enquiry into an application form. For a fictional UK office furniture supplier, a postcode and approximate number of desks might distinguish a viable installation from an enquiry outside the service area. Asking for an entire floor plan at this stage could be unnecessary friction.",
+          "Check the advertiser's eligibility and privacy policy before testing; the spend amounts are in US dollars, not monthly sterling budget targets. Google describes a good compliance record and eligible business sector as general requirements. Do not increase spend simply to qualify for a different ad format."
+        ]
+      },
+      {
+        "heading": "Judge it on qualified opportunities, not form fills",
+        "paragraphs": [
+          "Suppose the supplier spends £600 in a representative period and receives 30 website enquiries, of which 12 qualify for a sales conversation. That is £20 per enquiry and £50 per qualified opportunity. A hosted-form test might bring 60 submissions for £600 but only eight qualified prospects. The reported cost per lead would halve to £10 while the cost of a qualified opportunity rises to £75. These are illustrative numbers, not expected results.",
+          "Use a defined test budget, distinguish Google-hosted submissions from site enquiries in the reporting, and confirm that leads reach the sales team promptly. Google offers delivery through downloads, email notifications and integrations; make sure the relevant delivery process works before judging the traffic. Compare accepted leads, sales opportunities and eventual revenue over a consistent conversion window, taking duplicates and invalid enquiries out of the comparison."
+        ]
+      }
+    ],
+    "takeaway": "Check which lead form experience your Search campaign is eligible to serve, and keep the conversion goal aligned to the business outcome. Try a hosted form only if it can collect enough information for the next step and you can measure the quality of the resulting enquiries.",
+    "sources": [
+      {
+        "name": "Google Ads Help: lead forms in responsive search ads and campaigns (expanded guidance)",
+        "href": "https://support.google.com/google-ads/answer/17079814?hl=en"
+      },
+      {
+        "name": "Google Ads Help: lead form assets and lead delivery",
+        "href": "https://support.google.com/google-ads/answer/9423234?hl=en-GB"
+      },
+      {
+        "name": "Google Ads policies: lead form requirements",
+        "href": "https://support.google.com/adspolicy/answer/9472930?hl=en-GB"
+      },
+      {
+        "name": "Google Ads Help: creating and managing lead form assets",
+        "href": "https://support.google.com/google-ads/answer/16726130?hl=en-GB"
+      },
+      {
+        "name": "Search Engine Roundtable: 29 December reporting",
+        "href": "https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html"
+      }
+    ]
+  },
+  {
     "slug": "google-ads-dynamic-callouts-as-headlines",
     "date": "2026-12-23",
     "publishedDate": "2026-12-28",
